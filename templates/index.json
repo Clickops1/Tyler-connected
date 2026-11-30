@@ -243,7 +243,8 @@
             "caption": "Power tools, supplies and renovation gear for DIYers and contractors.",
             "icon": "tools",
             "x": 14,
-            "y": 68
+            "y": 68,
+            "collection": "tools-renovation-gear"
           }
         },
         "m1": {
@@ -254,7 +255,8 @@
             "caption": "Watches and jewelry, brand new at liquidation prices.",
             "icon": "watch",
             "x": 36,
-            "y": 40
+            "y": 40,
+            "collection": "watches-jewelry"
           }
         },
         "m2": {
@@ -265,7 +267,8 @@
             "caption": "Kitchen, decor and everyday household finds.",
             "icon": "home",
             "x": 60,
-            "y": 62
+            "y": 62,
+            "collection": "home-goods"
           }
         },
         "m3": {

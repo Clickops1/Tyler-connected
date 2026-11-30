@@ -30,7 +30,7 @@
             "icon": "tools",
             "title": "Tools & renovation gear",
             "caption": "Power tools, supplies and renovation gear for DIYers and contractors.",
-            "collection": "",
+            "collection": "tools-renovation-gear",
             "link": "",
             "cta": "Shop"
           }
@@ -41,7 +41,7 @@
             "icon": "watch",
             "title": "Watches & jewelry",
             "caption": "Watches and jewelry, brand new at liquidation prices.",
-            "collection": "",
+            "collection": "watches-jewelry",
             "link": "",
             "cta": "Shop"
           }
@@ -52,7 +52,7 @@
             "icon": "home",
             "title": "Home goods",
             "caption": "Kitchen, decor and everyday household finds.",
-            "collection": "",
+            "collection": "home-goods",
             "link": "",
             "cta": "Shop"
           }

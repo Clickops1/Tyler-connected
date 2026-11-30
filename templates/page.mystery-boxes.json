@@ -120,7 +120,8 @@
         "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
         "categories_note": "Choose a category when you add a box to your cart.",
         "wrap_label": "Gift wrap +",
-        "wrap_free_label": "Free gift wrap"
+        "wrap_free_label": "Free gift wrap",
+        "fallback_link": "/collections/mystery-boxes"
       },
       "blocks": {
         "x0": {
@@ -131,7 +132,8 @@
             "description": "One mystery item. Made for gift swaps and stocking stuffers.",
             "icon": "star",
             "featured": false,
-            "wrap_price": "Free"
+            "wrap_price": "Free",
+            "product": "white-elephant-mystery-gift"
           }
         },
         "x1": {
@@ -142,7 +144,8 @@
             "description": "A box of brand-new mystery finds.",
             "icon": "box",
             "featured": false,
-            "wrap_price": "$5"
+            "wrap_price": "$5",
+            "product": "mystery-box-50"
           }
         },
         "x2": {
@@ -153,7 +156,8 @@
             "description": "More finds, bigger surprises.",
             "icon": "box",
             "featured": true,
-            "wrap_price": "$5"
+            "wrap_price": "$5",
+            "product": "mystery-box-100"
           }
         },
         "x3": {
@@ -164,7 +168,8 @@
             "description": "Our biggest box of mystery finds.",
             "icon": "box",
             "featured": false,
-            "wrap_price": "$5"
+            "wrap_price": "$5",
+            "product": "mystery-box-150"
           }
         }
       },
