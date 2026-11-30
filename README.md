@@ -150,7 +150,8 @@ The brand guidelines say: don't invent prices, hours, policies, reviews, stock c
 - [ ] Do they still carry **furniture and electronics**? The categories now follow Tyler's list: watches, jewelry,
       home goods, tools and renovation gear (plus mystery boxes).
 - [ ] Do the **Used** and **As is** condition labels apply, given the merchandise is brand new?
-- [ ] FAQ answers still to confirm: payment methods and the return policy.
+- [ ] Write the **refund policy** in Settings → Policies to match the FAQ: most items are sold as-is; returns are
+      accepted case by case after the customer calls, texts or emails first.
 - [ ] Phone number: blank for now. Add it in the Visit section, which also turns on the "Book a visit" button.
 - [ ] Booking method: a phone call, a contact form, or a booking app? Set the Visit section's booking link.
 - [ ] Email address for the contact page.

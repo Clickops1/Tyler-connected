@@ -147,7 +147,7 @@
           "type": "question",
           "settings": {
             "question": "How do I pay?",
-            "answer": "<p>Securely at checkout. You'll see every payment option available there.</p>"
+            "answer": "<p>Online, pay by card at checkout. In the showroom, we take card or cash.</p>"
           }
         },
         "q3_1": {
@@ -161,7 +161,7 @@
           "type": "question",
           "settings": {
             "question": "What's your return policy?",
-            "answer": "<p>See our <a href=\"/policies/refund-policy\">return policy</a> for the details.</p>"
+            "answer": "<p>Most items are sold as-is, so please look closely at the photos and description, or come see it in person first. We do sometimes accept returns case by case: call or text 414-732-4767 or email GreatunknownLLC@gmail.com before you send anything back. See our <a href=\"/policies/refund-policy\">return policy</a> for the details.</p>"
           }
         }
       },
