@@ -5,7 +5,7 @@
       "settings": {
         "eyebrow": "Visit the store",
         "heading": "Come take a look.",
-        "text": "Oak Creek, WI \u00b7 Milwaukee area",
+        "text": "442 W Rawson Ave, Oak Creek, WI 53154",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-2",
@@ -18,9 +18,9 @@
       "settings": {
         "eyebrow": "Find us",
         "heading": "Plan your visit.",
-        "address": "Oak Creek, WI",
+        "address": "442 W Rawson Ave\nOak Creek, WI 53154",
         "hours": "Showroom open by appointment",
-        "phone": "",
+        "phone": "414-732-4767",
         "button_label": "Book a visit",
         "button_link": "",
         "show_map": true,
@@ -54,7 +54,7 @@
           "type": "question",
           "settings": {
             "question": "Where are you?",
-            "answer": "<p>We're in Oak Creek, Wisconsin, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
+            "answer": "<p>442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
           }
         },
         "q2_1": {

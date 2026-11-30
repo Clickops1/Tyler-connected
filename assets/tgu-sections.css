@@ -1109,3 +1109,39 @@ tgu-reviews { display: block; }
   .tgu-hero .tgu-buttons { margin-top: 2.4rem; }
   .tgu-page-hero .tgu-hero__tagline { font-size: 1.8rem; }
 }
+
+/* Mystery tiers: gift wrap + categories */
+.tgu-tier__wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px dashed rgba(215, 177, 141, 0.7);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.tgu-tier__wrap svg { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tgu-tier--featured .tgu-tier__wrap { border-color: rgba(38, 42, 27, 0.5); }
+.tgu-tiers__cats { margin-top: 4rem; text-align: center; }
+.tgu-tiers__cats-title {
+  margin: 0 0 1.6rem;
+  font-family: var(--font-heading-family);
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 2.4rem;
+  letter-spacing: 0.02em;
+  color: var(--tgu-sand);
+}
+.tgu-tiers__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.tgu-tiers__chip {
+  padding: 1rem 1.8rem;
+  border-radius: 40px;
+  border: 1.5px solid rgba(215, 177, 141, 0.6);
+  color: var(--tgu-cream);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.tgu-tiers__cats-note { margin: 1.6rem 0 0; font-size: 1.4rem; color: var(--tgu-cream); opacity: 0.85; }

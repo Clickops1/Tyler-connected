@@ -3,7 +3,7 @@
     "hero": {
       "type": "tgu-page-hero",
       "settings": {
-        "eyebrow": "Oak Creek, WI \u00b7 Milwaukee area",
+        "eyebrow": "442 W Rawson Ave, Oak Creek, WI 53154",
         "heading": "Liquidation store in Oak Creek, WI.",
         "text": "Unclaimed and recovered new products at liquidation prices, near Milwaukee.",
         "button_label": "Plan your visit",
@@ -16,9 +16,9 @@
     "story": {
       "type": "tgu-story",
       "settings": {
-        "eyebrow": "Oak Creek, WI \u00b7 Milwaukee area",
+        "eyebrow": "442 W Rawson Ave, Oak Creek, WI 53154",
         "heading": "Your local liquidation store near Milwaukee.",
-        "text": "<p>The Great Unknown Liquidation is a family-owned store in Oak Creek, Wisconsin, run by Tyler and Kylee Rude. We buy overstock, lost and unclaimed packages, and liquidation products, and pass the savings on to DIYers, contractors and everyday shoppers.</p><p>What you'll find on our shelves:</p><ul><li>Watches</li><li>Jewelry</li><li>Home goods</li><li>Tools</li><li>Renovation gear</li></ul><p>Every visit is a treasure hunt.</p>",
+        "text": "<p>The Great Unknown Liquidation is a family-owned store at 442 W Rawson Ave in Oak Creek, Wisconsin, run by Tyler and Kylee Rude. We buy overstock, lost and unclaimed packages, and liquidation products, and pass the savings on to DIYers, contractors and everyday shoppers.</p><p>What you'll find on our shelves:</p><ul><li>Watches</li><li>Jewelry</li><li>Home goods</li><li>Tools</li><li>Renovation gear</li></ul><p>Every visit is a treasure hunt.</p>",
         "signature": "",
         "button_label": "Plan your visit",
         "button_link": "/pages/visit",
@@ -111,9 +111,9 @@
       "settings": {
         "eyebrow": "Visit the store",
         "heading": "Come take a look.",
-        "address": "Oak Creek, WI",
+        "address": "442 W Rawson Ave\nOak Creek, WI 53154",
         "hours": "Showroom open by appointment",
-        "phone": "",
+        "phone": "414-732-4767",
         "button_label": "Book a visit",
         "button_link": "",
         "show_map": true,
@@ -147,7 +147,7 @@
           "type": "question",
           "settings": {
             "question": "Where are you?",
-            "answer": "<p>We're in Oak Creek, Wisconsin, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
+            "answer": "<p>442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
           }
         },
         "q2_1": {

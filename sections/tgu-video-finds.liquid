@@ -23,8 +23,8 @@
         {%- endif -%}
         <h2 class="tgu-h2 tgu-heading">{{ section.settings.heading | escape }}</h2>
       </div>
-      {%- if section.settings.follow_label != blank and settings.social_tiktok_link != blank -%}
-        <a class="button button--secondary" href="{{ settings.social_tiktok_link }}" target="_blank" rel="noopener">
+      {%- if section.settings.follow_label != blank and settings.social_instagram_link != blank -%}
+        <a class="button button--secondary" href="{{ settings.social_instagram_link }}" target="_blank" rel="noopener">
           {{- section.settings.follow_label | escape -}}
         </a>
       {%- endif -%}
@@ -99,8 +99,8 @@
     {
       "type": "text",
       "id": "follow_label",
-      "label": "TikTok button",
-      "default": "Follow on TikTok"
+      "label": "Instagram button",
+      "default": "Follow on Instagram"
     },
     {
       "type": "color_scheme",

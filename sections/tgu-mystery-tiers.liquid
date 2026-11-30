@@ -61,6 +61,12 @@
             {%- if block.settings.description != blank -%}
               <span class="tgu-tier__text">{{ block.settings.description | escape }}</span>
             {%- endif -%}
+            {%- if block.settings.wrap_price != blank -%}
+              <span class="tgu-tier__wrap">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12M12 9c-1.5-3-5-4.5-6-2.5S8.5 9 12 9zm0 0c1.5-3 5-4.5 6-2.5S15.5 9 12 9z"/></svg>
+                {{ section.settings.wrap_label | escape }} {{ block.settings.wrap_price | escape }}
+              </span>
+            {%- endif -%}
             {%- if p != blank and p.available == false -%}
               <span class="tgu-tier__cta">{{ 'products.product.sold_out' | t }}</span>
             {%- else -%}
@@ -70,6 +76,22 @@
         </li>
       {%- endfor -%}
     </ul>
+
+    {%- assign cats = section.settings.categories | split: ',' -%}
+    {%- if cats.size > 0 -%}
+      <div class="tgu-tiers__cats">
+        <p class="tgu-tiers__cats-title">{{ section.settings.categories_heading | escape }}</p>
+        <ul class="tgu-tiers__chips" role="list">
+          {%- for c in cats -%}
+            {%- assign c = c | strip -%}
+            {%- if c != blank -%}<li class="tgu-tiers__chip">{{ c | escape }}</li>{%- endif -%}
+          {%- endfor -%}
+        </ul>
+        {%- if section.settings.categories_note != blank -%}
+          <p class="tgu-tiers__cats-note">{{ section.settings.categories_note | escape }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
   </div>
 </section>
 
@@ -84,6 +106,10 @@
     { "type": "text", "id": "heading", "label": "Heading", "default": "Pick your price." },
     { "type": "text", "id": "text", "label": "Intro", "default": "We pick the surprise." },
     { "type": "text", "id": "cta", "label": "Card link text", "default": "Shop" },
+    { "type": "text", "id": "categories_heading", "label": "Categories heading", "default": "Pick your category" },
+    { "type": "text", "id": "categories", "label": "Categories (comma separated)", "default": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles", "info": "Match the Category option on the box products." },
+    { "type": "text", "id": "categories_note", "label": "Categories note", "default": "Choose a category when you add a box to your cart." },
+    { "type": "text", "id": "wrap_label", "label": "Gift wrap label", "default": "Gift wrap +" },
     { "type": "url", "id": "fallback_link", "label": "Link for cards without a product", "info": "e.g. your mystery box collection." },
     {
       "type": "color_scheme",
@@ -121,6 +147,7 @@
         { "type": "product", "id": "product", "label": "Product", "info": "Its price and sold-out state show automatically." },
         { "type": "text", "id": "price_text", "label": "Price text", "info": "Overrides the product price, e.g. \"$20–$40\"." },
         { "type": "textarea", "id": "description", "label": "Description" },
+        { "type": "text", "id": "wrap_price", "label": "Gift wrap price", "info": "e.g. $5. Leave blank if this box has no gift wrap option." },
         {
           "type": "select",
           "id": "icon",

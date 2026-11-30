@@ -22,7 +22,7 @@
         "type": "text",
         "id": "tgu_street",
         "label": "Street address",
-        "default": ""
+        "default": "442 W Rawson Ave"
       },
       {
         "type": "text",
@@ -40,7 +40,7 @@
         "type": "text",
         "id": "tgu_postal",
         "label": "ZIP",
-        "default": ""
+        "default": "53154"
       },
       {
         "type": "text",

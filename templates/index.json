@@ -35,11 +35,11 @@
       "settings": {
         "badge": "Now available",
         "heading": "Mystery boxes are here.",
-        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20\u2013$40 white elephant gift with a single mystery item inside.</p>",
+        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20\u2013$40 white elephant gift with a single mystery item inside. Choose health & beauty, electronics & toys, pet, home goods or collectibles, and add gift wrap.</p>",
         "show_signup": false,
         "button_label": "Get mystery box updates",
         "success_message": "You're on the list. We'll tell you the moment they drop.",
-        "follow_label": "Follow the finds on TikTok",
+        "follow_label": "Follow the finds on Instagram",
         "color_scheme": "scheme-2",
         "padding_top": 96,
         "padding_bottom": 96,
@@ -68,9 +68,9 @@
       "settings": {
         "eyebrow": "Visit the store",
         "heading": "Come take a look.",
-        "address": "Oak Creek, WI",
+        "address": "442 W Rawson Ave\nOak Creek, WI 53154",
         "hours": "Showroom open by appointment",
-        "phone": "",
+        "phone": "414-732-4767",
         "button_label": "Book a visit",
         "button_link": "",
         "show_map": true,
@@ -176,7 +176,7 @@
           "settings": {
             "icon": "trail",
             "title": "Spot the find",
-            "text": "Browse the newest finds right here, or follow along on TikTok @tguliquidation."
+            "text": "Browse the newest finds right here, or follow along on Instagram @greatunknown414."
           }
         },
         "s1": {
@@ -311,7 +311,7 @@
       "settings": {
         "eyebrow": "Straight from the aisles",
         "heading": "Watch the hunt.",
-        "follow_label": "Follow on TikTok",
+        "follow_label": "Follow on Instagram",
         "color_scheme": "scheme-2",
         "padding_top": 96,
         "padding_bottom": 96

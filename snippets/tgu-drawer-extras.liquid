@@ -1,5 +1,5 @@
 {%- comment -%}
-  Brand block inside the hamburger menu: tagline, "Book a visit" button, address, hours, contact, TikTok.
+  Brand block inside the hamburger menu: tagline, "Book a visit" button, address, hours, contact, Instagram.
   Reads the business details from Theme settings → TGU Liquidation.
 {%- endcomment -%}
 <div class="tgu-drawer">
@@ -46,10 +46,10 @@
         </dd>
       </div>
     {%- endif -%}
-    {%- if settings.social_tiktok_link != blank -%}
+    {%- if settings.social_instagram_link != blank -%}
       <div>
         <dt>Follow the finds</dt>
-        <dd><a href="{{ settings.social_tiktok_link }}" target="_blank" rel="noopener">TikTok @tguliquidation</a></dd>
+        <dd><a href="{{ settings.social_instagram_link }}" target="_blank" rel="noopener">Instagram @{{ settings.social_instagram_link | split: 'instagram.com/' | last | remove: '/' }}</a></dd>
       </div>
     {%- endif -%}
   </dl>

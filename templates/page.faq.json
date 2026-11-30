@@ -55,7 +55,7 @@
           "type": "question",
           "settings": {
             "question": "How often does new stock come in?",
-            "answer": "<p>Stock changes all the time. Check <a href=\"/collections/all?sort_by=created-descending\">New this week</a>, sign up for drop alerts, or follow along on TikTok @tguliquidation.</p>"
+            "answer": "<p>Stock changes all the time. Check <a href=\"/collections/all?sort_by=created-descending\">New this week</a>, sign up for drop alerts, or follow along on Instagram @greatunknown414.</p>"
           }
         },
         "q0_3": {
@@ -95,7 +95,7 @@
           "type": "question",
           "settings": {
             "question": "Where are you?",
-            "answer": "<p>We're in Oak Creek, Wisconsin, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
+            "answer": "<p>442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
           }
         },
         "q2_1": {
@@ -129,7 +129,7 @@
           "type": "question",
           "settings": {
             "question": "Do you ship, or is it pickup?",
-            "answer": "<p>See our <a href=\"/policies/shipping-policy\">shipping policy</a> for the options and costs.</p>"
+            "answer": "<p>We ship. Shipping is paid by the customer and calculated at checkout, before you pay. See our <a href=\"/policies/shipping-policy\">shipping policy</a> for the details.</p>"
           }
         },
         "q3_2": {
@@ -149,7 +149,7 @@
           "type": "question",
           "settings": {
             "question": "What mystery boxes do you have?",
-            "answer": "<p>$50, $100 and $150 mystery boxes, plus a $20\u2013$40 white elephant gift with a single mystery item inside. <a href=\"/pages/mystery-boxes\">See mystery boxes</a>.</p>"
+            "answer": "<p>$50, $100 and $150 mystery boxes, plus a $20\u2013$40 white elephant gift with a single mystery item inside. Pick a category (health & beauty, electronics & toys, pet, home goods or collectibles) and add gift wrap if you like. <a href=\"/pages/mystery-boxes\">See mystery boxes</a>.</p>"
           }
         },
         "c5": {

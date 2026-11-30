@@ -22,7 +22,7 @@
         "show_signup": false,
         "button_label": "Get mystery box updates",
         "success_message": "You're on the list. We'll tell you the moment they drop.",
-        "follow_label": "Follow the finds on TikTok",
+        "follow_label": "Follow the finds on Instagram",
         "color_scheme": "scheme-3",
         "padding_top": 96,
         "padding_bottom": 96,
@@ -115,7 +115,11 @@
         "cta": "Shop",
         "color_scheme": "scheme-2",
         "padding_top": 96,
-        "padding_bottom": 96
+        "padding_bottom": 96,
+        "categories_heading": "Pick your category",
+        "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
+        "categories_note": "Choose a category when you add a box to your cart.",
+        "wrap_label": "Gift wrap +"
       },
       "blocks": {
         "x0": {
@@ -125,7 +129,8 @@
             "price_text": "$20\u2013$40",
             "description": "One mystery item. Made for gift swaps and stocking stuffers.",
             "icon": "star",
-            "featured": false
+            "featured": false,
+            "wrap_price": "$5"
           }
         },
         "x1": {
@@ -135,7 +140,8 @@
             "price_text": "$50",
             "description": "A box of brand-new mystery finds.",
             "icon": "box",
-            "featured": false
+            "featured": false,
+            "wrap_price": "$5"
           }
         },
         "x2": {
@@ -145,7 +151,8 @@
             "price_text": "$100",
             "description": "More finds, bigger surprises.",
             "icon": "box",
-            "featured": true
+            "featured": true,
+            "wrap_price": ""
           }
         },
         "x3": {
@@ -155,7 +162,8 @@
             "price_text": "$150",
             "description": "Our biggest box of mystery finds.",
             "icon": "box",
-            "featured": false
+            "featured": false,
+            "wrap_price": "$7.50"
           }
         }
       },
@@ -191,10 +199,34 @@
             "question": "What mystery boxes do you have?",
             "answer": "<p>$50, $100 and $150 mystery boxes, plus a $20\u2013$40 white elephant gift with a single mystery item inside.</p>"
           }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "Can I pick a category?",
+            "answer": "<p>Yes. Choose from health & beauty, electronics & toys, pet, home goods or collectibles when you add a box to your cart.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "Can you gift wrap it?",
+            "answer": "<p>Yes. Gift wrap is $5 on the white elephant gift and the $50 box, and $7.50 on the $150 box. Add it when you pick your box.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "Do you ship mystery boxes?",
+            "answer": "<p>Yes. Shipping is paid by the customer and calculated at checkout.</p>"
+          }
         }
       },
       "block_order": [
-        "q1"
+        "q1",
+        "q2",
+        "q3",
+        "q4"
       ]
     }
   },

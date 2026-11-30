@@ -124,7 +124,14 @@ default). It hides itself when nothing is sold out.
 
 ### Mystery boxes
 Create one product per box (White elephant gift $20–$40, $50 box, $100 box, $150 box) and a **Mystery boxes**
-collection. Then in the theme editor link each card in the **TGU mystery box tiers** section to its product, so the
+collection. Give each product two options so Shopify handles the pricing:
+- **Category**: Health & beauty, Electronics & toys, Pet, Home goods, Collectibles.
+- **Gift wrap**: No / Yes. Make the "Yes" variants cost more: +$5 on the white elephant gift and the $50 box,
+  +$7.50 on the $150 box (the $100 box has no wrap option unless Tyler adds one).
+
+### Shipping
+Customers pay for shipping. In **Settings → Shipping and delivery**, set up shipping rates (flat rates or carrier-
+calculated) for the US, and write the **Shipping policy** under Settings → Policies; the FAQ links to it. Then in the theme editor link each card in the **TGU mystery box tiers** section to its product, so the
 price and "sold out" state come from the store. Replace the box art with photos of the real boxes.
 
 ### Reviews
