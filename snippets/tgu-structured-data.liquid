@@ -51,6 +51,8 @@
   }
 </script>
 {%- if request.page_type == 'index' -%}
+  {%- comment -%} Built in a tag, not an output, so the braces don't end the output early {%- endcomment -%}
+  {%- assign search_target = request.origin | append: routes.search_url | append: '?q={search_term_string}' -%}
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -59,7 +61,7 @@
       "url": {{ request.origin | append: '/' | json }},
       "potentialAction": {
         "@type": "SearchAction",
-        "target": {{ request.origin | append: routes.search_url | append: '?q={search_term_string}' | json }},
+        "target": {{ search_target | json }},
         "query-input": "required name=search_term_string"
       }
     }
