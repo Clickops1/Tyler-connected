@@ -1,6 +1,6 @@
 {
   "current": {
-    "logo_width": 64,
+    "logo_width": 60,
     "customer_account_menu": "customer-account-main-menu",
     "color_schemes": {
       "scheme-1": {
@@ -68,7 +68,7 @@
     "spacing_grid_horizontal": 8,
     "spacing_grid_vertical": 8,
     "animations_reveal_on_scroll": true,
-    "animations_hover_elements": "none",
+    "animations_hover_elements": "default",
     "buttons_border_thickness": 1,
     "buttons_border_opacity": 100,
     "buttons_radius": 40,
@@ -204,7 +204,7 @@
   },
   "presets": {
     "Default": {
-      "logo_width": 64,
+      "logo_width": 60,
       "customer_account_menu": "customer-account-main-menu",
       "color_schemes": {
         "scheme-1": {
@@ -272,7 +272,7 @@
       "spacing_grid_horizontal": 8,
       "spacing_grid_vertical": 8,
       "animations_reveal_on_scroll": true,
-      "animations_hover_elements": "none",
+      "animations_hover_elements": "default",
       "buttons_border_thickness": 1,
       "buttons_border_opacity": 100,
       "buttons_radius": 40,
