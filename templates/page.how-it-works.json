@@ -74,7 +74,7 @@
         "badge": "Next drop",
         "live_badge": "Live now",
         "heading": "The next truckload.",
-        "text": "Fresh unclaimed and recovered finds, straight to the shelves. Get a heads-up the moment it lands.",
+        "text": "Fresh unclaimed and recovered finds land about every other week. Get a heads-up the moment the next one hits the shelves.",
         "count_label": "new finds in this drop",
         "live_button": "See the drop",
         "form_label": "Get drop alerts",
@@ -127,7 +127,7 @@
           "type": "question",
           "settings": {
             "question": "How often does new stock come in?",
-            "answer": "<p>Stock changes all the time. Check <a href=\"/collections/all?sort_by=created-descending\">New this week</a>, sign up for drop alerts, or follow along on Instagram @greatunknown414.</p>"
+            "answer": "<p>About every other week. Check <a href=\"/collections/all?sort_by=created-descending\">New this week</a>, sign up for drop alerts, or follow along on Instagram @greatunknown414.</p>"
           }
         },
         "q0_3": {

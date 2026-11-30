@@ -64,7 +64,12 @@
             {%- if block.settings.wrap_price != blank -%}
               <span class="tgu-tier__wrap">
                 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12M12 9c-1.5-3-5-4.5-6-2.5S8.5 9 12 9zm0 0c1.5-3 5-4.5 6-2.5S15.5 9 12 9z"/></svg>
-                {{ section.settings.wrap_label | escape }} {{ block.settings.wrap_price | escape }}
+                {%- assign wrap_lc = block.settings.wrap_price | downcase | strip -%}
+                {%- if wrap_lc == 'free' or wrap_lc == '$0' or wrap_lc == '0' -%}
+                  {{ section.settings.wrap_free_label | escape }}
+                {%- else -%}
+                  {{ section.settings.wrap_label | escape }} {{ block.settings.wrap_price | escape }}
+                {%- endif -%}
               </span>
             {%- endif -%}
             {%- if p != blank and p.available == false -%}
@@ -110,6 +115,7 @@
     { "type": "text", "id": "categories", "label": "Categories (comma separated)", "default": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles", "info": "Match the Category option on the box products." },
     { "type": "text", "id": "categories_note", "label": "Categories note", "default": "Choose a category when you add a box to your cart." },
     { "type": "text", "id": "wrap_label", "label": "Gift wrap label", "default": "Gift wrap +" },
+    { "type": "text", "id": "wrap_free_label", "label": "Free gift wrap label", "default": "Free gift wrap", "info": "Shown when a box's gift wrap price is \"Free\"." },
     { "type": "url", "id": "fallback_link", "label": "Link for cards without a product", "info": "e.g. your mystery box collection." },
     {
       "type": "color_scheme",
@@ -147,7 +153,7 @@
         { "type": "product", "id": "product", "label": "Product", "info": "Its price and sold-out state show automatically." },
         { "type": "text", "id": "price_text", "label": "Price text", "info": "Overrides the product price, e.g. \"$20–$40\"." },
         { "type": "textarea", "id": "description", "label": "Description" },
-        { "type": "text", "id": "wrap_price", "label": "Gift wrap price", "info": "e.g. $5. Leave blank if this box has no gift wrap option." },
+        { "type": "text", "id": "wrap_price", "label": "Gift wrap price", "info": "e.g. $5, or Free. Leave blank if this box has no gift wrap option." },
         {
           "type": "select",
           "id": "icon",

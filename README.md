@@ -126,8 +126,8 @@ default). It hides itself when nothing is sold out.
 Create one product per box (White elephant gift $20–$40, $50 box, $100 box, $150 box) and a **Mystery boxes**
 collection. Give each product two options so Shopify handles the pricing:
 - **Category**: Health & beauty, Electronics & toys, Pet, Home goods, Collectibles.
-- **Gift wrap**: No / Yes. Make the "Yes" variants cost more: +$5 on the white elephant gift and the $50 box,
-  +$7.50 on the $150 box (the $100 box has no wrap option unless Tyler adds one).
+- **Gift wrap**: No / Yes. Gift wrap is free on the white elephant gift; on the $50, $100 and $150 boxes the
+  "Yes" variants cost $5 more.
 
 ### Shipping
 Customers pay for shipping. In **Settings → Shipping and delivery**, set up shipping rates (flat rates or carrier-
@@ -150,7 +150,7 @@ The brand guidelines say: don't invent prices, hours, policies, reviews, stock c
 - [ ] Do they still carry **furniture and electronics**? The categories now follow Tyler's list: watches, jewelry,
       home goods, tools and renovation gear (plus mystery boxes).
 - [ ] Do the **Used** and **As is** condition labels apply, given the merchandise is brand new?
-- [ ] FAQ answers still to confirm: how often new stock comes in, payment methods, shipping vs pickup, return policy.
+- [ ] FAQ answers still to confirm: payment methods and the return policy.
 - [ ] Phone number: blank for now. Add it in the Visit section, which also turns on the "Book a visit" button.
 - [ ] Booking method: a phone call, a contact form, or a booking app? Set the Visit section's booking link.
 - [ ] Email address for the contact page.
