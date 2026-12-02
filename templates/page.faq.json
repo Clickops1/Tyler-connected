@@ -5,7 +5,7 @@
       "settings": {
         "eyebrow": "Help & FAQ",
         "heading": "Questions? We've got answers.",
-        "text": "Honest answers about prices, condition, the showroom and orders.",
+        "text": "Honest answers about prices, condition, pickup and orders.",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-2",
@@ -23,8 +23,8 @@
         "empty_text": "No questions match that. Try another word, or send us a message.",
         "schema": true,
         "cta_heading": "Still wondering?",
-        "cta_text": "Come see the store in person, or send us a message.",
-        "cta_label": "Visit or contact us",
+        "cta_text": "Book an appointment to see something in person, or send us a message.",
+        "cta_label": "Contact us",
         "cta_link": "",
         "color_scheme": "scheme-1",
         "padding_top": 80,
@@ -88,28 +88,28 @@
         "c2": {
           "type": "category",
           "settings": {
-            "title": "The showroom"
+            "title": "Pickup & appointments"
           }
         },
         "q2_0": {
           "type": "question",
           "settings": {
-            "question": "Where are you?",
-            "answer": "<p>442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
+            "question": "Where do I pick up my order?",
+            "answer": "<p>Local pickup is at 442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. Choose local pickup at checkout. <a href=\"/pages/visit\">Get directions</a>.</p>"
           }
         },
         "q2_1": {
           "type": "question",
           "settings": {
             "question": "Do I need an appointment?",
-            "answer": "<p>Yes, the showroom is open by appointment. <a href=\"/pages/visit\">Book a visit</a> and we'll set up a time.</p>"
+            "answer": "<p>Yes. Seeing inventory in person is by appointment only. Call or text 414-732-4767, or <a href=\"/pages/visit\">book an appointment</a>.</p>"
           }
         },
         "q2_2": {
           "type": "question",
           "settings": {
             "question": "Can I see an item before I buy it?",
-            "answer": "<p>Yes. Book a visit and come take a look in person.</p>"
+            "answer": "<p>Yes, by appointment. Call or text 414-732-4767 to set a time.</p>"
           }
         },
         "c3": {
@@ -122,14 +122,14 @@
           "type": "question",
           "settings": {
             "question": "How do I pay?",
-            "answer": "<p>Online, pay by card at checkout. In the showroom, we take card or cash.</p>"
+            "answer": "<p>Online, pay by card at checkout. For local pickup and appointments, we take card or cash.</p>"
           }
         },
         "q3_1": {
           "type": "question",
           "settings": {
             "question": "Do you ship, or is it pickup?",
-            "answer": "<p>We ship. Shipping is paid by the customer and calculated at checkout, before you pay. See our <a href=\"/policies/shipping-policy\">shipping policy</a> for the details.</p>"
+            "answer": "<p>We ship, or you can choose local pickup in Oak Creek at checkout. Shipping is paid by the customer and calculated at checkout, before you pay. See our <a href=\"/policies/shipping-policy\">shipping policy</a> for the details.</p>"
           }
         },
         "q3_2": {

@@ -1,5 +1,5 @@
 {%- comment -%}
-  Brand block inside the hamburger menu: tagline, "Book a visit" button, address, hours, contact, Instagram.
+  Brand block inside the hamburger menu: tagline, "Book an appointment" button, address, hours, contact, Instagram.
   Reads the business details from Theme settings → TGU Liquidation.
 {%- endcomment -%}
 <div class="tgu-drawer">
@@ -18,7 +18,7 @@
     {%- if settings.tgu_city != blank -%}
       {%- capture tgu_addr -%}{% if settings.tgu_street != blank %}{{ settings.tgu_street }}, {% endif %}{{ settings.tgu_city }}, {{ settings.tgu_region }} {{ settings.tgu_postal }}{%- endcapture -%}
       <div>
-        <dt>Visit</dt>
+        <dt>Pickup</dt>
         <dd>
           <a href="https://www.google.com/maps/search/?api=1&query={{ tgu_addr | strip | url_encode }}" target="_blank" rel="noopener">
             {%- if settings.tgu_street != blank -%}{{ settings.tgu_street | escape }}<br>{%- endif -%}
@@ -29,7 +29,7 @@
     {%- endif -%}
     {%- if settings.tgu_hours != blank -%}
       <div>
-        <dt>Hours</dt>
+        <dt>Appointments</dt>
         <dd>{{ settings.tgu_hours | escape }}</dd>
       </div>
     {%- endif -%}

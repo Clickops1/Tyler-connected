@@ -4,9 +4,9 @@
       "type": "tgu-page-hero",
       "settings": {
         "eyebrow": "442 W Rawson Ave, Oak Creek, WI 53154",
-        "heading": "Liquidation store in Oak Creek, WI.",
+        "heading": "Liquidation deals in Oak Creek, WI.",
         "text": "Unclaimed and recovered new products at liquidation prices, near Milwaukee.",
-        "button_label": "Plan your visit",
+        "button_label": "Book an appointment",
         "button_link": "/pages/visit",
         "color_scheme": "scheme-2",
         "padding_top": 96,
@@ -17,10 +17,10 @@
       "type": "tgu-story",
       "settings": {
         "eyebrow": "442 W Rawson Ave, Oak Creek, WI 53154",
-        "heading": "Your local liquidation store near Milwaukee.",
-        "text": "<p>The Great Unknown Liquidation is a family-owned store at 442 W Rawson Ave in Oak Creek, Wisconsin, run by Tyler and Kylee Rude. We buy overstock, lost and unclaimed packages, and liquidation products, and pass the savings on to DIYers, contractors and everyday shoppers.</p><p>What you'll find on our shelves:</p><ul><li>Watches</li><li>Jewelry</li><li>Home goods</li><li>Tools</li><li>Renovation gear</li></ul><p>Every visit is a treasure hunt.</p>",
+        "heading": "Your local liquidation source near Milwaukee.",
+        "text": "<p>The Great Unknown Liquidation is a family-owned business at 442 W Rawson Ave in Oak Creek, Wisconsin, run by Tyler and Kylee Rude. We buy overstock, lost and unclaimed packages, and liquidation products, and pass the savings on to DIYers, contractors and everyday shoppers.</p><p>What you'll find on our shelves:</p><ul><li>Watches</li><li>Jewelry</li><li>Home goods</li><li>Tools</li><li>Renovation gear</li></ul><p>Every find is a treasure hunt.</p>",
         "signature": "",
-        "button_label": "Plan your visit",
+        "button_label": "Book an appointment",
         "button_link": "/pages/visit",
         "color_scheme": "scheme-1",
         "padding_top": 96,
@@ -112,12 +112,12 @@
     "visit": {
       "type": "tgu-visit",
       "settings": {
-        "eyebrow": "Visit the store",
-        "heading": "Come take a look.",
+        "eyebrow": "By appointment only",
+        "heading": "Pickup & appointments.",
         "address": "442 W Rawson Ave\nOak Creek, WI 53154",
-        "hours": "Showroom open by appointment",
+        "hours": "Viewing by appointment only",
         "phone": "414-732-4767",
-        "button_label": "Book a visit",
+        "button_label": "Book an appointment",
         "button_link": "",
         "show_map": true,
         "color_scheme": "scheme-4",
@@ -131,14 +131,14 @@
       "type": "tgu-faq",
       "settings": {
         "eyebrow": "Good to know",
-        "heading": "Visiting us",
+        "heading": "Pickup & appointments",
         "show_search": false,
         "search_label": "Search questions",
         "empty_text": "No questions match that. Try another word, or send us a message.",
         "schema": false,
         "cta_heading": "",
-        "cta_text": "Come see the store in person, or send us a message.",
-        "cta_label": "Visit or contact us",
+        "cta_text": "Book an appointment to see something in person, or send us a message.",
+        "cta_label": "Contact us",
         "cta_link": "",
         "color_scheme": "scheme-1",
         "padding_top": 80,
@@ -149,22 +149,22 @@
         "q2_0": {
           "type": "question",
           "settings": {
-            "question": "Where are you?",
-            "answer": "<p>442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. <a href=\"/pages/visit\">Get directions</a>.</p>"
+            "question": "Where do I pick up my order?",
+            "answer": "<p>Local pickup is at 442 W Rawson Ave, Oak Creek, WI 53154, in the Milwaukee area. Choose local pickup at checkout. <a href=\"/pages/visit\">Get directions</a>.</p>"
           }
         },
         "q2_1": {
           "type": "question",
           "settings": {
             "question": "Do I need an appointment?",
-            "answer": "<p>Yes, the showroom is open by appointment. <a href=\"/pages/visit\">Book a visit</a> and we'll set up a time.</p>"
+            "answer": "<p>Yes. Seeing inventory in person is by appointment only. Call or text 414-732-4767, or <a href=\"/pages/visit\">book an appointment</a>.</p>"
           }
         },
         "q2_2": {
           "type": "question",
           "settings": {
             "question": "Can I see an item before I buy it?",
-            "answer": "<p>Yes. Book a visit and come take a look in person.</p>"
+            "answer": "<p>Yes, by appointment. Call or text 414-732-4767 to set a time.</p>"
           }
         }
       },

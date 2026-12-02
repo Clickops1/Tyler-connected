@@ -30,7 +30,7 @@
             <li class="tgu-visit__item">
               {% render 'tgu-icon', icon: 'pin' %}
               <div>
-                <span class="tgu-visit__label">Address</span>
+                <span class="tgu-visit__label">Pickup address</span>
                 <a href="https://www.google.com/maps/search/?api=1&query={{ address_query }}" target="_blank" rel="noopener">
                   {{- section.settings.address | escape | newline_to_br -}}
                 </a>
@@ -41,7 +41,7 @@
             <li class="tgu-visit__item">
               {% render 'tgu-icon', icon: 'calendar' %}
               <div>
-                <span class="tgu-visit__label">Hours</span>
+                <span class="tgu-visit__label">Appointments</span>
                 {{ section.settings.hours | escape | newline_to_br }}
               </div>
             </li>
@@ -107,13 +107,13 @@
       "type": "text",
       "id": "eyebrow",
       "label": "Eyebrow",
-      "default": "Visit the store"
+      "default": "By appointment only"
     },
     {
       "type": "text",
       "id": "heading",
       "label": "Heading",
-      "default": "Come take a look."
+      "default": "Pickup & appointments."
     },
     {
       "type": "textarea",
@@ -125,7 +125,7 @@
       "type": "textarea",
       "id": "hours",
       "label": "Hours",
-      "default": "Showroom open by appointment",
+      "default": "Viewing by appointment only",
       "info": "Confirm with Tyler before launch."
     },
     {
@@ -138,7 +138,7 @@
       "type": "text",
       "id": "button_label",
       "label": "Booking button label",
-      "default": "Book a visit",
+      "default": "Book an appointment",
       "info": "Links to the booking link below, or calls the phone number if no link is set. Hidden if neither is set."
     },
     {

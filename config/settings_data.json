@@ -195,11 +195,11 @@
     "tgu_city": "Oak Creek",
     "tgu_region": "WI",
     "tgu_postal": "53154",
-    "tgu_hours": "Showroom open by appointment",
+    "tgu_hours": "Viewing by appointment only",
     "tgu_phone": "414-732-4767",
     "tgu_email": "GreatunknownLLC@gmail.com",
     "tgu_service_area": "the Milwaukee area",
-    "tgu_menu_cta": "Book a visit",
+    "tgu_menu_cta": "Book an appointment",
     "tgu_menu_tagline": "Brand-new finds. Liquidation prices."
   },
   "presets": {
@@ -399,11 +399,11 @@
       "tgu_city": "Oak Creek",
       "tgu_region": "WI",
       "tgu_postal": "53154",
-      "tgu_hours": "Showroom open by appointment",
+      "tgu_hours": "Viewing by appointment only",
       "tgu_phone": "414-732-4767",
       "tgu_email": "GreatunknownLLC@gmail.com",
       "tgu_service_area": "the Milwaukee area",
-      "tgu_menu_cta": "Book a visit",
+      "tgu_menu_cta": "Book an appointment",
       "tgu_menu_tagline": "Brand-new finds. Liquidation prices."
     }
   }

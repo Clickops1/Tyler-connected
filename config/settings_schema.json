@@ -46,7 +46,7 @@
         "type": "text",
         "id": "tgu_hours",
         "label": "Hours (shown on the site)",
-        "default": "Showroom open by appointment",
+        "default": "Viewing by appointment only",
         "info": "Confirm with Tyler before launch."
       },
       {
@@ -64,7 +64,7 @@
       {
         "type": "url",
         "id": "tgu_booking_url",
-        "label": "\"Book a visit\" link",
+        "label": "\"Book an appointment\" link",
         "info": "Defaults to /pages/visit."
       },
       {
@@ -81,7 +81,7 @@
         "type": "text",
         "id": "tgu_menu_cta",
         "label": "Menu button",
-        "default": "Book a visit"
+        "default": "Book an appointment"
       },
       {
         "type": "text",

@@ -1,5 +1,5 @@
 {%- comment -%}
-  Site-wide structured data for search engines: the store as a local business (schema.org "Store"), built only from
+  Site-wide structured data for search engines: the business as an online store (schema.org "OnlineStore") with its pickup address, built only from
   the confirmed business details in Theme settings → TGU Liquidation. Fields left blank there are left out here.
   Replaces Dawn's generic Organization block.
 {%- endcomment -%}
@@ -17,7 +17,7 @@
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Store",
+    "@type": "OnlineStore",
     "@id": {{ request.origin | append: '/#store' | json }},
     "name": {{ shop.name | json }},
     "url": {{ request.origin | append: '/' | json }},
