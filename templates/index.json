@@ -4,7 +4,7 @@
       "type": "tgu-hero",
       "settings": {
         "eyebrow": "Family-owned liquidation \u00b7 Oak Creek, WI",
-        "heading": "Every aisle is new ground.",
+        "heading": "Every drop is new ground.",
         "tagline": "Mystery boxes are here. More finds coming soon.",
         "button_label_1": "Shop mystery boxes",
         "button_link_1": "/collections/mystery-boxes",
@@ -231,7 +231,7 @@
       "settings": {
         "eyebrow": "Choose your trail",
         "heading": "Where will the hunt take you?",
-        "text": "Every aisle is new ground. Pick a stop and see what's on the shelves.",
+        "text": "Every drop is new ground. Pick a stop and see what's on the shelves.",
         "cta": "Explore",
         "color_scheme": "scheme-2",
         "padding_top": 96,
@@ -315,7 +315,7 @@
     "reels": {
       "type": "tgu-video-finds",
       "settings": {
-        "eyebrow": "Straight from the aisles",
+        "eyebrow": "Straight from the truck",
         "heading": "Watch the hunt.",
         "follow_label": "Follow on Instagram",
         "color_scheme": "scheme-2",
