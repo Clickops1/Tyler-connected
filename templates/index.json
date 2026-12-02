@@ -5,9 +5,9 @@
       "settings": {
         "eyebrow": "Family-owned liquidation \u00b7 Oak Creek, WI",
         "heading": "Every aisle is new ground.",
-        "tagline": "Brand-new finds. Liquidation prices.",
-        "button_label_1": "See the latest finds",
-        "button_link_1": "shopify://collections/all",
+        "tagline": "Mystery boxes are here. More finds coming soon.",
+        "button_label_1": "Shop mystery boxes",
+        "button_link_1": "/collections/mystery-boxes",
         "button_label_2": "Book a visit",
         "button_link_2": "",
         "show_logo": true,
@@ -28,7 +28,8 @@
         "color_scheme": "scheme-1",
         "padding_top": 64,
         "padding_bottom": 96
-      }
+      },
+      "disabled": true
     },
     "mystery": {
       "type": "tgu-mystery-teaser",
@@ -47,7 +48,8 @@
         "reveal_close_label": "Close the box",
         "shop_label": "Shop mystery boxes",
         "shop_link": "/pages/mystery-boxes"
-      }
+      },
+      "disabled": true
     },
     "story": {
       "type": "tgu-story",
@@ -214,7 +216,8 @@
         "color_scheme": "scheme-3",
         "padding_top": 64,
         "padding_bottom": 64
-      }
+      },
+      "disabled": true
     },
     "divider": {
       "type": "tgu-divider",
@@ -295,15 +298,15 @@
       "type": "tgu-drop",
       "settings": {
         "drop_date": "",
-        "badge": "Next drop",
+        "badge": "Coming soon",
         "live_badge": "Live now",
-        "heading": "The next truckload.",
-        "text": "Fresh unclaimed and recovered finds land about every other week. Get a heads-up the moment the next one hits the shelves.",
+        "heading": "Full inventory coming soon.",
+        "text": "We're photographing the shelves now: watches, jewelry, home goods, tools and renovation gear. Get a heads-up the moment it's online.",
         "count_label": "new finds in this drop",
         "live_button": "See the drop",
-        "form_label": "Get drop alerts",
+        "form_label": "Tell me when it's live",
         "form_button": "Notify me",
-        "success": "You're in. We'll email you when the next drop lands.",
+        "success": "You're on the list. We'll email you when the full inventory is online.",
         "color_scheme": "scheme-3",
         "padding_top": 96,
         "padding_bottom": 96
@@ -365,21 +368,96 @@
       },
       "blocks": {},
       "block_order": []
+    },
+    "tiers": {
+      "type": "tgu-mystery-tiers",
+      "settings": {
+        "badge": "Now available",
+        "heading": "Mystery boxes are here.",
+        "text": "Pick your price. We pick the surprise.",
+        "cta": "Shop",
+        "color_scheme": "scheme-2",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "categories_heading": "Pick your category",
+        "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
+        "categories_note": "Choose a category when you add a box to your cart.",
+        "wrap_label": "Gift wrap +",
+        "wrap_free_label": "Free gift wrap",
+        "fallback_link": "/collections/mystery-boxes"
+      },
+      "blocks": {
+        "x0": {
+          "type": "tier",
+          "settings": {
+            "name": "White elephant gift",
+            "price_text": "$20\u2013$40",
+            "description": "One mystery item. Made for gift swaps and stocking stuffers.",
+            "icon": "star",
+            "featured": false,
+            "wrap_price": "Free",
+            "product": "white-elephant-mystery-gift"
+          }
+        },
+        "x1": {
+          "type": "tier",
+          "settings": {
+            "name": "The $50 box",
+            "price_text": "$50",
+            "description": "A box of brand-new mystery finds.",
+            "icon": "box",
+            "featured": false,
+            "wrap_price": "$5",
+            "product": "mystery-box-50"
+          }
+        },
+        "x2": {
+          "type": "tier",
+          "settings": {
+            "name": "The $100 box",
+            "price_text": "$100",
+            "description": "More finds, bigger surprises.",
+            "icon": "box",
+            "featured": true,
+            "wrap_price": "$5",
+            "product": "mystery-box-100"
+          }
+        },
+        "x3": {
+          "type": "tier",
+          "settings": {
+            "name": "The $150 box",
+            "price_text": "$150",
+            "description": "Our biggest box of mystery finds.",
+            "icon": "box",
+            "featured": false,
+            "wrap_price": "$5",
+            "product": "mystery-box-150"
+          }
+        }
+      },
+      "block_order": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ]
     }
   },
   "order": [
     "hero",
+    "tiers",
+    "drop",
     "ticker",
     "map",
-    "latest",
-    "drop",
     "reels",
     "trail",
-    "mystery",
-    "sold",
     "story",
     "reviews",
     "divider",
-    "visit"
+    "visit",
+    "latest",
+    "mystery",
+    "sold"
   ]
 }

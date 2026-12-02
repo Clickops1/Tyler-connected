@@ -5,7 +5,7 @@
       "settings": {
         "eyebrow": "What we carry",
         "heading": "Unclaimed and recovered finds, all over the map.",
-        "text": "Brand-new products at liquidation prices.",
+        "text": "Full inventory coming soon. Mystery boxes are live now.",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-2",
@@ -164,7 +164,8 @@
         "color_scheme": "scheme-1",
         "padding_top": 64,
         "padding_bottom": 96
-      }
+      },
+      "disabled": true
     },
     "sold": {
       "type": "tgu-just-sold",
@@ -178,7 +179,8 @@
         "color_scheme": "scheme-3",
         "padding_top": 64,
         "padding_bottom": 64
-      }
+      },
+      "disabled": true
     }
   },
   "order": [

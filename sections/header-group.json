@@ -17,10 +17,10 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Watches, jewelry, tools & home goods. Liquidation prices.",
+            "text": "Mystery boxes are live. Full inventory coming soon.",
             "text_alignment": "center",
             "color_scheme": "scheme-3",
-            "link": "shopify://collections/all"
+            "link": "/collections/mystery-boxes"
           }
         }
       },

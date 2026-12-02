@@ -4,8 +4,8 @@
       "type": "tgu-page-hero",
       "settings": {
         "eyebrow": "Drops",
-        "heading": "Fresh off the truck.",
-        "text": "New stock lands all the time. Here's what just came in.",
+        "heading": "Full inventory coming soon.",
+        "text": "Mystery boxes are live now. The shelves are next.",
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-2",
@@ -17,15 +17,15 @@
       "type": "tgu-drop",
       "settings": {
         "drop_date": "",
-        "badge": "Next drop",
+        "badge": "Coming soon",
         "live_badge": "Live now",
-        "heading": "The next truckload.",
-        "text": "Fresh unclaimed and recovered finds land about every other week. Get a heads-up the moment the next one hits the shelves.",
+        "heading": "Full inventory coming soon.",
+        "text": "We're photographing the shelves now: watches, jewelry, home goods, tools and renovation gear. Get a heads-up the moment it's online.",
         "count_label": "new finds in this drop",
         "live_button": "See the drop",
-        "form_label": "Get drop alerts",
+        "form_label": "Tell me when it's live",
         "form_button": "Notify me",
-        "success": "You're in. We'll email you when the next drop lands.",
+        "success": "You're on the list. We'll email you when the full inventory is online.",
         "color_scheme": "scheme-3",
         "padding_top": 96,
         "padding_bottom": 96
@@ -43,7 +43,8 @@
         "color_scheme": "scheme-1",
         "padding_top": 64,
         "padding_bottom": 96
-      }
+      },
+      "disabled": true
     },
     "reels": {
       "type": "tgu-video-finds",
@@ -100,7 +101,8 @@
         "color_scheme": "scheme-3",
         "padding_top": 64,
         "padding_bottom": 64
-      }
+      },
+      "disabled": true
     }
   },
   "order": [
