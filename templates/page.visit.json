@@ -16,7 +16,7 @@
     "visit": {
       "type": "tgu-visit",
       "settings": {
-        "eyebrow": "Find us",
+        "eyebrow": "Local pickup",
         "heading": "Pickup & appointments.",
         "address": "442 W Rawson Ave\nOak Creek, WI 53154",
         "hours": "Viewing by appointment only",
@@ -34,7 +34,7 @@
     "faq": {
       "type": "tgu-faq",
       "settings": {
-        "eyebrow": "Before you come",
+        "eyebrow": "Before you book",
         "heading": "Good to know",
         "show_search": false,
         "search_label": "Search questions",
