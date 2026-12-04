@@ -59,8 +59,9 @@
 
         <div class="tgu-buttons">
           {%- if section.settings.button_label != blank -%}
-            {%- if section.settings.button_link != blank -%}
-              <a class="button" href="{{ section.settings.button_link }}">{{ section.settings.button_label | escape }}</a>
+            {%- assign book_link = section.settings.button_link | default: settings.tgu_booking_url -%}
+            {%- if book_link != blank -%}
+              <a class="button" href="{{ book_link }}">{{ section.settings.button_label | escape }}</a>
             {%- elsif section.settings.phone != blank -%}
               <a class="button" href="tel:{{ phone_digits }}">{{ section.settings.button_label | escape }}</a>
             {%- endif -%}

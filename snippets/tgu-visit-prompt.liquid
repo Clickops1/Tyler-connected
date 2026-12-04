@@ -10,7 +10,7 @@
       <p class="tgu-visit-prompt__text">{{ block.settings.text | escape }}</p>
     {%- endif -%}
     {%- if block.settings.link_label != blank -%}
-      <a class="tgu-visit-prompt__link" href="{{ block.settings.link | default: '/pages/visit' }}">
+      <a class="tgu-visit-prompt__link" href="{{ block.settings.link | default: settings.tgu_booking_url | default: '/pages/visit' }}">
         {{- block.settings.link_label | escape }} &rarr;
       </a>
     {%- endif -%}

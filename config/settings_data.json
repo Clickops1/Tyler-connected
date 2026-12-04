@@ -218,7 +218,8 @@
           "shadow": "#15180e"
         }
       }
-    }
+    },
+    "tgu_booking_url": "https://www.thegreatunknown.shop/products/see-it-in-person?variant=68670594744363&open_calendar=true"
   },
   "presets": {
     "Default": {
@@ -423,7 +424,8 @@
       "tgu_service_area": "the Milwaukee area",
       "tgu_menu_cta": "Book an appointment",
       "tgu_menu_tagline": "Brand-new finds. Liquidation prices.",
-      "tgu_intro": true
+      "tgu_intro": true,
+      "tgu_booking_url": "https://www.thegreatunknown.shop/products/see-it-in-person?variant=68670594744363&open_calendar=true"
     }
   }
 }

@@ -54,7 +54,7 @@
             </a>
           {%- endif -%}
           {%- if section.settings.button_label_2 != blank -%}
-            <a class="button button--secondary" href="{{ section.settings.button_link_2 | default: '#visit' }}">
+            <a class="button button--secondary" href="{{ section.settings.button_link_2 | default: settings.tgu_booking_url | default: '#visit' }}">
               {{- section.settings.button_label_2 | escape -}}
             </a>
           {%- endif -%}
