@@ -107,11 +107,31 @@
 </section>
 
 {%- if has_instagram -%}
-  <script async src="https://www.instagram.com/embed.js"></script>
   <script>
-    document.addEventListener('shopify:section:load', function () {
-      if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
-    });
+    (function () {
+      // Load Instagram's embed script only when the videos are about to scroll into view (keeps the page light on phones)
+      var root = document.getElementById('shopify-section-{{ section.id }}');
+      var loaded = false;
+      function load() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.instagram.com/embed.js';
+        document.body.appendChild(s);
+      }
+      if (root && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+        }, { rootMargin: '600px 0px' });
+        io.observe(root);
+      } else {
+        load();
+      }
+      document.addEventListener('shopify:section:load', function () {
+        if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
+      });
+    })();
   </script>
 {%- endif -%}
 
