@@ -8,7 +8,7 @@
 {%- liquid
   assign has_video = false
   for block in section.blocks
-    if block.settings.video != blank
+    if block.settings.video != blank or block.settings.video_url != blank
       assign has_video = true
     endif
   endfor
@@ -37,13 +37,25 @@
 
       <div class="tgu-promo__grid">
         {%- for block in section.blocks -%}
-          {%- if block.settings.video == blank -%}{%- continue -%}{%- endif -%}
+          {%- if block.settings.video == blank and block.settings.video_url == blank -%}{%- continue -%}{%- endif -%}
           <figure class="tgu-promo__item" {{ block.shopify_attributes }}>
             <div class="tgu-promo__media">
-              {{
-                block.settings.video
-                | video_tag: autoplay: false, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', class: 'tgu-promo__video', image_size: '1200x'
-              }}
+              {%- if block.settings.video != blank -%}
+                {{
+                  block.settings.video
+                  | video_tag: autoplay: false, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', class: 'tgu-promo__video', image_size: '1200x'
+                }}
+              {%- else -%}
+                <video
+                  class="tgu-promo__video"
+                  src="{{ block.settings.video_url | escape }}"
+                  {% if block.settings.poster_url != blank %}poster="{{ block.settings.poster_url | escape }}"{% endif %}
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+              {%- endif -%}
               <button type="button" class="tgu-promo__sound" data-tgu-sound aria-pressed="false">
                 <span data-off>{{ section.settings.sound_on_label | escape }}</span>
                 <span data-on hidden>{{ section.settings.sound_off_label | escape }}</span>
@@ -181,6 +193,17 @@
           "type": "video",
           "id": "video",
           "label": "Video"
+        },
+        {
+          "type": "text",
+          "id": "video_url",
+          "label": "Or video link (.mp4)",
+          "info": "Used when no video is picked above. Paste a Shopify video link from Content > Files."
+        },
+        {
+          "type": "text",
+          "id": "poster_url",
+          "label": "Cover image link (optional)"
         },
         {
           "type": "text",

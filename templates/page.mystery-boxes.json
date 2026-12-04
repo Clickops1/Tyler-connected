@@ -242,14 +242,16 @@
           "type": "video",
           "settings": {
             "caption": "",
-            "video": "shopify://files/videos/Great Unknown - Boss Breakdance (Mystery Boxes) - v2.mp4"
+            "video_url": "https://cdn.shopify.com/videos/c/vp/1a7f01c0973e4a8581789a8328930556/1a7f01c0973e4a8581789a8328930556.HD-720p-4.5Mbps-103946166.mp4",
+            "poster_url": "https://cdn.shopify.com/s/files/1/0813/6684/3435/files/preview_images/1a7f01c0973e4a8581789a8328930556.thumbnail.0000000000.jpg?v=1796419191"
           }
         },
         "v1": {
           "type": "video",
           "settings": {
             "caption": "",
-            "video": "shopify://files/videos/Great Unknown Mystery Boxes - motion graphics v1.mp4"
+            "video_url": "https://cdn.shopify.com/videos/c/vp/c3f638550bba4fbb973274362bc784a6/c3f638550bba4fbb973274362bc784a6.HD-720p-4.5Mbps-103946168.mp4",
+            "poster_url": "https://cdn.shopify.com/s/files/1/0813/6684/3435/files/preview_images/c3f638550bba4fbb973274362bc784a6.thumbnail.0000000000.jpg?v=1796419215"
           }
         }
       },
