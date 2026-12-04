@@ -49,8 +49,8 @@
     "reels": {
       "type": "tgu-video-finds",
       "settings": {
-        "eyebrow": "Straight from the truck",
-        "heading": "Watch the hunt.",
+        "eyebrow": "From the beginning",
+        "heading": "Follow the journey.",
         "follow_label": "Follow on Instagram",
         "color_scheme": "scheme-2",
         "padding_top": 96,
@@ -60,33 +60,29 @@
         "r0": {
           "type": "reel",
           "settings": {
-            "caption": "Look what came off the truck"
+            "instagram_url": "https://www.instagram.com/p/Dfs5bLHh5Gg/",
+            "caption": "Watch on Instagram"
           }
         },
         "r1": {
           "type": "reel",
           "settings": {
-            "caption": "Pallet of tile, unboxed"
+            "instagram_url": "https://www.instagram.com/p/DevI9TcBxD0/",
+            "caption": "Watch on Instagram"
           }
         },
         "r2": {
           "type": "reel",
           "settings": {
-            "caption": "Watch of the week"
-          }
-        },
-        "r3": {
-          "type": "reel",
-          "settings": {
-            "caption": "Mystery find of the week"
+            "instagram_url": "https://www.instagram.com/p/Def3Rn7hMFR/",
+            "caption": "Watch on Instagram"
           }
         }
       },
       "block_order": [
         "r0",
         "r1",
-        "r2",
-        "r3"
+        "r2"
       ]
     },
     "sold": {
