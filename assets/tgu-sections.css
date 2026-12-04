@@ -1160,7 +1160,7 @@ tgu-reviews { display: block; }
 .tgu-reel__placeholder--link span { text-decoration: underline; text-underline-offset: 4px; }
 .tgu-reels__app { margin-top: 3.2rem; }
 
-/* ---------- Mystery box promo videos ---------- */
+/* ---------- Mystery box promo videos (vertical) ---------- */
 .tgu-promo__head { text-align: center; margin-bottom: 3.2rem; }
 .tgu-promo__grid { display: grid; gap: 2.4rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); max-width: 780px; margin: 0 auto; }
 @media (max-width: 749px) { .tgu-promo__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .8rem; } .tgu-promo__item { scroll-snap-align: center; } }
