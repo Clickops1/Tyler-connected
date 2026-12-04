@@ -2,7 +2,8 @@
 
 {%- comment -%}
   Shoppable finds videos: vertical clips (upload in Shopify Files) that each link to the product shown.
-  Videos play muted while on screen and pause off screen. No video uploaded yet: a branded placeholder shows.
+  Videos play muted while on screen and pause off screen. A card can instead show an Instagram reel (paste its link).
+  With neither, the card links to the Instagram profile. An Instagram feed app can also be added as an app block.
 {%- endcomment -%}
 
 {%- style -%}
@@ -32,6 +33,7 @@
 
     <ul class="tgu-reels__track" role="list">
       {%- for block in section.blocks -%}
+        {%- if block.type == '@app' -%}{%- continue -%}{%- endif -%}
         {%- assign p = block.settings.product -%}
         <li
           class="tgu-reel{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
@@ -41,22 +43,42 @@
           {% endif %}
           {{ block.shopify_attributes }}
         >
-          <div class="tgu-reel__media">
-            {%- if block.settings.video != blank -%}
-              {{
-                block.settings.video
-                | video_tag: autoplay: false, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', class: 'tgu-reel__video', image_size: '600x'
-              }}
-            {%- else -%}
-              <div class="tgu-reel__placeholder" aria-hidden="true">
-                {% render 'tgu-icon', icon: 'mountains' %}
-                <span>Video coming soon</span>
-              </div>
-            {%- endif -%}
-            {%- if block.settings.caption != blank -%}
-              <p class="tgu-reel__caption">{{ block.settings.caption | escape }}</p>
-            {%- endif -%}
-          </div>
+          {%- if block.settings.video == blank and block.settings.instagram_url != blank -%}
+            {%- assign has_instagram = true -%}
+            <div class="tgu-reel__media tgu-reel__media--ig">
+              <blockquote
+                class="instagram-media tgu-reel__ig"
+                data-instgrm-permalink="{{ block.settings.instagram_url | escape }}"
+                data-instgrm-version="14"
+              >
+                <a href="{{ block.settings.instagram_url | escape }}" target="_blank" rel="noopener">
+                  {{- block.settings.caption | default: 'Watch on Instagram' | escape -}}
+                </a>
+              </blockquote>
+            </div>
+          {%- else -%}
+            <div class="tgu-reel__media">
+              {%- if block.settings.video != blank -%}
+                {{
+                  block.settings.video
+                  | video_tag: autoplay: false, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', class: 'tgu-reel__video', image_size: '600x'
+                }}
+              {%- elsif settings.social_instagram_link != blank -%}
+                <a class="tgu-reel__placeholder tgu-reel__placeholder--link" href="{{ settings.social_instagram_link }}" target="_blank" rel="noopener">
+                  {% render 'tgu-icon', icon: 'mountains' %}
+                  <span>See it on Instagram</span>
+                </a>
+              {%- else -%}
+                <div class="tgu-reel__placeholder" aria-hidden="true">
+                  {% render 'tgu-icon', icon: 'mountains' %}
+                  <span>Video coming soon</span>
+                </div>
+              {%- endif -%}
+              {%- if block.settings.caption != blank -%}
+                <p class="tgu-reel__caption">{{ block.settings.caption | escape }}</p>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
           {%- if p != blank -%}
             <a class="tgu-reel__product" href="{{ p.url }}">
               {%- if p.featured_media -%}
@@ -74,8 +96,24 @@
         </li>
       {%- endfor -%}
     </ul>
+
+    {%- comment -%} Instagram feed apps (e.g. Instafeed) can be added as an app block and show here {%- endcomment -%}
+    {%- for block in section.blocks -%}
+      {%- if block.type == '@app' -%}
+        <div class="tgu-reels__app" {{ block.shopify_attributes }}>{% render block %}</div>
+      {%- endif -%}
+    {%- endfor -%}
   </div>
 </section>
+
+{%- if has_instagram -%}
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <script>
+    document.addEventListener('shopify:section:load', function () {
+      if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
+    });
+  </script>
+{%- endif -%}
 
 {% schema %}
 {
@@ -131,6 +169,9 @@
   ],
   "blocks": [
     {
+      "type": "@app"
+    },
+    {
       "type": "reel",
       "name": "Video",
       "settings": [
@@ -139,6 +180,12 @@
           "id": "video",
           "label": "Vertical video",
           "info": "Short, muted-friendly clip (5–20 seconds). Upload it here or in Content > Files."
+        },
+        {
+          "type": "url",
+          "id": "instagram_url",
+          "label": "Instagram post or reel link",
+          "info": "Paste a link like https://www.instagram.com/reel/ABC123/ to show that reel here. Used when no video is uploaded."
         },
         {
           "type": "text",

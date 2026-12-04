@@ -1145,3 +1145,17 @@ tgu-reviews { display: block; }
   font-weight: 600;
 }
 .tgu-tiers__cats-note { margin: 1.6rem 0 0; font-size: 1.4rem; color: var(--tgu-cream); opacity: 0.85; }
+
+/* Finds videos: Instagram reels + profile fallback */
+.tgu-reel__media--ig {
+  aspect-ratio: auto;
+  min-height: 46rem;
+  background: var(--tgu-cream);
+  overflow: hidden;
+}
+.tgu-reel__ig.instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; max-width: 100% !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.tgu-reel__ig a { display: block; padding: 2.4rem; color: var(--tgu-forest); font-weight: 600; }
+.tgu-reel__placeholder--link { text-decoration: none !important; transition: background-color 0.3s var(--tgu-ease); }
+.tgu-reel__placeholder--link:hover { background-color: rgba(215, 177, 141, 0.1); }
+.tgu-reel__placeholder--link span { text-decoration: underline; text-underline-offset: 4px; }
+.tgu-reels__app { margin-top: 3.2rem; }
