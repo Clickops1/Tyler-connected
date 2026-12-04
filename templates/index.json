@@ -3,7 +3,7 @@
     "hero": {
       "type": "tgu-hero",
       "settings": {
-        "eyebrow": "Family-owned liquidation \u00b7 Oak Creek, WI",
+        "eyebrow": "Family-owned liquidation · Oak Creek, WI",
         "heading": "Every drop is new ground.",
         "tagline": "Mystery boxes are here. More finds coming soon.",
         "button_label_1": "Shop mystery boxes",
@@ -36,7 +36,7 @@
       "settings": {
         "badge": "Now available",
         "heading": "Mystery boxes are here.",
-        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20\u2013$40 white elephant gift with a single mystery item inside. Choose health & beauty, electronics & toys, pet, home goods or collectibles, and add gift wrap.</p>",
+        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20–$40 white elephant gift with a single mystery item inside. Choose health & beauty, electronics & toys, pet, home goods or collectibles, and add gift wrap.</p>",
         "show_signup": false,
         "button_label": "Get mystery box updates",
         "success_message": "You're on the list. We'll tell you the moment they drop.",
@@ -297,7 +297,7 @@
     "drop": {
       "type": "tgu-drop",
       "settings": {
-        "drop_date": "",
+        "drop_date": "2026-12-11T10:00-06:00",
         "badge": "Coming soon",
         "live_badge": "Live now",
         "heading": "Full inventory coming soon.",
@@ -391,7 +391,7 @@
           "type": "tier",
           "settings": {
             "name": "White elephant gift",
-            "price_text": "$20\u2013$40",
+            "price_text": "$20–$40",
             "description": "One mystery item. Made for gift swaps and stocking stuffers.",
             "icon": "star",
             "featured": false,
