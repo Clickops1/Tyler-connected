@@ -18,7 +18,7 @@
       "settings": {
         "badge": "Now available",
         "heading": "What's inside? That's the fun part.",
-        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20\u2013$40 white elephant gift with a single mystery item inside.</p>",
+        "text": "<p>Pick your price: $50, $100 or $150 mystery boxes, or a $20–$40 white elephant gift with a single mystery item inside.</p>",
         "show_signup": false,
         "button_label": "Get mystery box updates",
         "success_message": "You're on the list. We'll tell you the moment they drop.",
@@ -128,7 +128,7 @@
           "type": "tier",
           "settings": {
             "name": "White elephant gift",
-            "price_text": "$20\u2013$40",
+            "price_text": "$20–$40",
             "description": "One mystery item. Made for gift swaps and stocking stuffers.",
             "icon": "star",
             "featured": false,
@@ -203,7 +203,7 @@
           "type": "question",
           "settings": {
             "question": "What mystery boxes do you have?",
-            "answer": "<p>$50, $100 and $150 mystery boxes, plus a $20\u2013$40 white elephant gift with a single mystery item inside.</p>"
+            "answer": "<p>$50, $100 and $150 mystery boxes, plus a $20–$40 white elephant gift with a single mystery item inside.</p>"
           }
         },
         "q2": {
@@ -234,10 +234,43 @@
         "q3",
         "q4"
       ]
+    },
+    "promo": {
+      "type": "tgu-promo-video",
+      "blocks": {
+        "v0": {
+          "type": "video",
+          "settings": {
+            "caption": ""
+          }
+        },
+        "v1": {
+          "type": "video",
+          "settings": {
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "v0",
+        "v1"
+      ],
+      "settings": {
+        "eyebrow": "Watch the trailer",
+        "heading": "What's in the box?",
+        "sound_on_label": "Sound on",
+        "sound_off_label": "Sound off",
+        "button_label": "",
+        "button_link": "/collections/mystery-boxes",
+        "color_scheme": "scheme-3",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
     }
   },
   "order": [
     "hero",
+    "promo",
     "tiers",
     "teaser",
     "ticker",

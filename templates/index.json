@@ -438,10 +438,43 @@
         "x2",
         "x3"
       ]
+    },
+    "promo": {
+      "type": "tgu-promo-video",
+      "blocks": {
+        "v0": {
+          "type": "video",
+          "settings": {
+            "caption": ""
+          }
+        },
+        "v1": {
+          "type": "video",
+          "settings": {
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "v0",
+        "v1"
+      ],
+      "settings": {
+        "eyebrow": "Watch the trailer",
+        "heading": "What's in the box?",
+        "sound_on_label": "Sound on",
+        "sound_off_label": "Sound off",
+        "button_label": "Shop mystery boxes",
+        "button_link": "/collections/mystery-boxes",
+        "color_scheme": "scheme-3",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
     }
   },
   "order": [
     "hero",
+    "promo",
     "tiers",
     "drop",
     "ticker",
