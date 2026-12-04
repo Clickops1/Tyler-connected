@@ -445,13 +445,15 @@
         "v0": {
           "type": "video",
           "settings": {
-            "caption": ""
+            "caption": "",
+            "video": "shopify://files/videos/Great Unknown - Boss Breakdance (Mystery Boxes) - v2.mp4"
           }
         },
         "v1": {
           "type": "video",
           "settings": {
-            "caption": ""
+            "caption": "",
+            "video": "shopify://files/videos/Great Unknown Mystery Boxes - motion graphics v1.mp4"
           }
         }
       },
