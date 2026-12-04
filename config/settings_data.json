@@ -21,7 +21,7 @@
     "tgu_menu_tagline": "Brand-new finds. Liquidation prices.",
     "tgu_new_badge_days": 7,
     "tgu_new_badge_label": "Just in",
-    "tgu_intro": false,
+    "tgu_intro": true,
     "logo_width": 60,
     "type_header_font": "montserrat_n7",
     "heading_scale": 100,

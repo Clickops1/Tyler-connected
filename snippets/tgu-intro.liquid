@@ -1,7 +1,7 @@
 {%- comment -%}
-  Homepage intro (about 5 seconds): a trail draws across the map to an X, a mystery box slams onto it, rattles with light
-  leaking out, blasts its lid off with a shockwave and a burst of finds, the logo rises, the headline punches in,
-  then the camera dives into the box and the site appears.
+  Homepage intro: a trail draws across the map to an X, a mystery box slams onto it and rattles with light leaking out.
+  "Tap to open" blasts the lid off with a boom (Web Audio, no files) and a buzz; with no tap it opens by itself, silently.
+  Shockwave, a burst of finds, the logo rises, the headline punches in, then the camera dives into the box.
   Built with transform and opacity only, so it stays light on phones. Plays once per browser session.
   Skipped for reduced motion, in the theme editor, and when already seen.
   Turn it off in Theme settings > TGU Liquidation > Homepage intro.
@@ -20,56 +20,73 @@
 </script>
 <style>
   .tgu-intro { position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; color: #F7EFE4; transform-origin: 50% 42%;
-    background: radial-gradient(ellipse at 50% 42%, #353b2b 0%, #262A1B 48%, #0e100a 100%);
-    animation: tgu-i-dive .75s cubic-bezier(.6, 0, .9, .4) 4.45s forwards; }
+    background: radial-gradient(ellipse at 50% 42%, #353b2b 0%, #262A1B 48%, #0e100a 100%); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .tgu-intro.is-open { animation: tgu-i-dive .75s cubic-bezier(.6, 0, .9, .4) 1.9s forwards; }
   .tgu-intro[style*="pointer-events"] { visibility: hidden; }
   .tgu-intro-off .tgu-intro { display: none; }
   .tgu-intro.is-done { animation: tgu-i-fade .3s ease-in forwards; }
   .tgu-intro * { box-sizing: border-box; }
   .tgu-intro__map { position: absolute; inset: 0; width: 100%; height: 100%; }
   .tgu-intro__topo { opacity: .12; }
-  .tgu-intro__trail { fill: none; stroke: #D7B18D; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 12; opacity: .9; }
+  .tgu-intro__trail { fill: none; stroke: #D7B18D; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 12; opacity: .9; animation: tgu-i-dim .6s ease-out 1.6s forwards; }
   .tgu-intro__trail-mask { fill: none; stroke: #fff; stroke-width: 12; stroke-linecap: round; animation: tgu-i-draw 1s cubic-bezier(.5, 0, .3, 1) .15s forwards; }
   .tgu-intro__x { opacity: 0; transform-box: fill-box; transform-origin: center; animation: tgu-i-stamp .35s cubic-bezier(.2, 1.8, .4, 1) 1s forwards; }
   .tgu-intro__cam { position: absolute; inset: 0; display: grid; place-items: center; transform-origin: 50% 42%;
-    animation: tgu-i-tense .95s ease-in 1.6s forwards, tgu-i-kick .5s cubic-bezier(.2, 1.4, .4, 1) 2.55s forwards; }
+    animation: tgu-i-tense 1.6s ease-in 1.6s forwards; }
+  .is-open .tgu-intro__cam { animation: tgu-i-kick .5s cubic-bezier(.2, 1.4, .4, 1) forwards; }
   .tgu-intro__stage { position: relative; width: min(74vw, 360px); text-align: center; animation: tgu-i-impact .45s ease-out 1.5s both; }
   .tgu-intro__boxwrap { position: relative; }
   .tgu-intro__glow { position: absolute; left: 50%; top: 48%; width: 200%; aspect-ratio: 1; margin: -100% 0 0 -100%; border-radius: 50%;
     background: radial-gradient(circle, rgba(255, 242, 220, .95) 0%, rgba(239, 217, 191, .5) 18%, rgba(215, 177, 141, .18) 38%, transparent 62%);
-    opacity: 0; transform: scale(.1); animation: tgu-i-glow 1.5s cubic-bezier(.2, .9, .3, 1) 2.55s forwards; pointer-events: none; }
+    opacity: 0; transform: scale(.1); pointer-events: none; }
+  .is-open .tgu-intro__glow { animation: tgu-i-glow 1.5s cubic-bezier(.2, .9, .3, 1) forwards; }
   .tgu-intro__rays { position: absolute; left: 50%; top: 48%; width: 300%; aspect-ratio: 1; margin: -150% 0 0 -150%; opacity: 0; pointer-events: none;
     background: repeating-conic-gradient(from 0deg, rgba(239, 217, 191, .22) 0deg 4deg, transparent 4deg 18deg);
     -webkit-mask-image: radial-gradient(circle, #000 0%, rgba(0, 0, 0, .6) 30%, transparent 62%); mask-image: radial-gradient(circle, #000 0%, rgba(0, 0, 0, .6) 30%, transparent 62%);
-    animation: tgu-i-rays 2.2s ease-out 2.55s forwards; }
+  }
+  .is-open .tgu-intro__rays { animation: tgu-i-rays 2.2s ease-out forwards; }
   .tgu-intro__ring { position: absolute; left: 50%; top: 58%; width: 60%; aspect-ratio: 1; margin: -30% 0 0 -30%; border-radius: 50%;
     border: 3px solid rgba(239, 217, 191, .8); opacity: 0; pointer-events: none; }
   .tgu-intro__ring--land { top: 88%; height: auto; aspect-ratio: 4 / 1; margin: -7.5% 0 0 -30%; border-color: rgba(215, 177, 141, .6); animation: tgu-i-ring-land .7s ease-out 1.5s forwards; }
-  .tgu-intro__ring--blast { animation: tgu-i-ring-blast .9s cubic-bezier(.1, .7, .3, 1) 2.55s forwards; }
-  .tgu-intro__ring--blast2 { animation: tgu-i-ring-blast 1.1s cubic-bezier(.1, .7, .3, 1) 2.68s forwards; border-width: 2px; }
+  .tgu-intro__ring--blast2 { border-width: 2px; }
+  .is-open .tgu-intro__ring--blast { animation: tgu-i-ring-blast .9s cubic-bezier(.1, .7, .3, 1) forwards; }
+  .is-open .tgu-intro__ring--blast2 { animation: tgu-i-ring-blast 1.1s cubic-bezier(.1, .7, .3, 1) .13s forwards; }
   .tgu-intro__box { position: relative; display: block; width: 100%; height: auto; overflow: visible;
-    animation: tgu-i-slam .4s cubic-bezier(.55, 0, .95, .45) 1.1s both, tgu-i-rattle .95s linear 1.6s forwards; }
-  .tgu-intro__lid { transform-box: fill-box; transform-origin: 50% 100%; animation: tgu-i-lid .85s cubic-bezier(.15, .85, .3, 1) 2.55s forwards; }
-  .tgu-intro__leak { opacity: 0; animation: tgu-i-leak .95s ease-in 1.6s forwards, tgu-i-fade .15s linear 2.55s forwards; }
-  .tgu-intro__q { animation: tgu-i-fade .12s linear 2.55s forwards; }
+    animation: tgu-i-slam .4s cubic-bezier(.55, 0, .95, .45) 1.1s both, tgu-i-rattle .95s linear 1.6s forwards, tgu-i-shake .36s linear 2.55s infinite; }
+  .is-open .tgu-intro__box { animation: tgu-i-pop .35s ease-out forwards; }
+  .tgu-intro__lid { transform-box: fill-box; transform-origin: 50% 100%; }
+  .is-open .tgu-intro__lid { animation: tgu-i-lid .85s cubic-bezier(.15, .85, .3, 1) forwards; }
+  .tgu-intro__leak { opacity: 0; animation: tgu-i-leak .95s ease-in 1.6s forwards, tgu-i-pulse .5s ease-in-out 2.55s infinite alternate; }
+  .is-open .tgu-intro__leak, .is-open .tgu-intro__q { animation: tgu-i-fade .15s linear forwards; }
   .tgu-intro__burst { position: absolute; left: 50%; top: 42%; width: 0; height: 0; z-index: 3; }
-  .tgu-intro__burst > * { position: absolute; opacity: 0; will-change: transform, opacity;
-    animation: tgu-i-spark var(--t) cubic-bezier(.08, .8, .3, 1) calc(2.55s + var(--w)) forwards; }
+  .tgu-intro__burst > * { position: absolute; opacity: 0; will-change: transform, opacity; }
+  .is-open .tgu-intro__burst > * { animation: tgu-i-spark var(--t) cubic-bezier(.08, .8, .3, 1) var(--w) forwards; }
   .tgu-intro__burst i { left: calc(var(--s) / -2); top: calc(var(--s) / -2); width: var(--s); height: var(--s); background: var(--c); }
   .tgu-intro__burst i.is-dot { border-radius: 50%; }
   .tgu-intro__burst i.is-gem { transform: rotate(45deg); }
   .tgu-intro__burst svg { left: calc(var(--s) / -2); top: calc(var(--s) / -2); width: var(--s); height: var(--s); fill: none; stroke: var(--c); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .tgu-intro__mark { position: absolute; left: 50%; top: 24%; width: 66%; margin-left: -33%; z-index: 2; opacity: 0; transform: translateY(40%) scale(.3);
-    animation: tgu-i-rise .9s cubic-bezier(.2, 1.5, .4, 1) 2.7s forwards; }
-  .tgu-intro__textwrap { position: relative; display: inline-block; margin-top: 2rem; overflow: hidden; padding: 0 .4rem; }
+  }
+  .is-open .tgu-intro__mark { animation: tgu-i-rise .9s cubic-bezier(.2, 1.5, .4, 1) .15s forwards; }
+  .tgu-intro__words { position: relative; margin-top: 2rem; }
+  .tgu-intro__textwrap { position: relative; display: inline-block; overflow: hidden; padding: 0 .4rem; }
+  .tgu-intro__tap { position: absolute; left: 0; right: 0; top: .6rem; margin: 0; font: 700 clamp(2.4rem, 7vw, 3.4rem)/1 Antonio, sans-serif; letter-spacing: .14em;
+    text-transform: uppercase; color: #EFD9BF; opacity: 0; animation: tgu-i-up .4s ease-out 1.9s forwards, tgu-i-beat .9s ease-in-out 2.3s infinite; pointer-events: none; }
+  .tgu-intro__tap small { display: block; margin-top: .8rem; font: 500 1.2rem Montserrat, sans-serif; letter-spacing: .2em; color: rgba(239, 217, 191, .7); }
+  .is-open .tgu-intro__tap { animation: tgu-i-fade .15s linear forwards; }
   .tgu-intro__text { margin: 0; font: 700 clamp(3.2rem, 9.5vw, 5.6rem)/.95 Antonio, sans-serif; text-transform: uppercase; letter-spacing: .03em; color: #D7B18D; }
-  .tgu-intro__text span span { display: inline-block; opacity: 0; animation: tgu-i-punch .4s cubic-bezier(.2, 1.7, .4, 1) calc(3.05s + var(--i) * .032s) forwards; }
+  .tgu-intro__text span span { display: inline-block; opacity: 0; }
+  .is-open .tgu-intro__text span span { animation: tgu-i-punch .4s cubic-bezier(.2, 1.7, .4, 1) calc(.5s + var(--i) * .032s) forwards; }
   .tgu-intro__sheen { position: absolute; top: -20%; bottom: -20%; left: -40%; width: 30%; transform: skewX(-20deg) translateX(0); opacity: 0;
-    background: linear-gradient(90deg, transparent, rgba(255, 246, 230, .75), transparent); animation: tgu-i-sheen .8s ease-in-out 3.75s forwards; pointer-events: none; }
-  .tgu-intro__sub { margin: .8rem 0 0; font: 300 italic 1.7rem Montserrat, sans-serif; color: #F7EFE4; opacity: 0; animation: tgu-i-up .5s ease-out 3.7s forwards; }
-  .tgu-intro__flash { position: absolute; inset: 0; background: #FFF3E0; opacity: 0; animation: tgu-i-flash .5s ease-out 2.55s forwards; pointer-events: none; }
+    background: linear-gradient(90deg, transparent, rgba(255, 246, 230, .75), transparent); pointer-events: none; }
+  .is-open .tgu-intro__sheen { animation: tgu-i-sheen .8s ease-in-out 1.2s forwards; }
+  .tgu-intro__sub { margin: .8rem 0 0; font: 300 italic 1.7rem Montserrat, sans-serif; color: #F7EFE4; opacity: 0; }
+  .is-open .tgu-intro__sub { animation: tgu-i-up .5s ease-out 1.15s forwards; }
+  .tgu-intro__flash { position: absolute; inset: 0; background: #FFF3E0; opacity: 0; pointer-events: none; }
+  .is-open .tgu-intro__flash { animation: tgu-i-flash .5s ease-out forwards; }
   .tgu-intro__whiteout { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, #FFF3E0 0%, #EFD9BF 40%, #D7B18D 100%); opacity: 0;
-    animation: tgu-i-whiteout .5s ease-in 4.55s forwards; pointer-events: none; }
+    pointer-events: none; }
+  .is-open .tgu-intro__whiteout { animation: tgu-i-whiteout .5s ease-in 2s forwards; }
   .tgu-intro__skip { position: absolute; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 5; padding: .9rem 1.6rem; border-radius: 40px;
     border: 1px solid rgba(215, 177, 141, .6); background: rgba(15, 17, 10, .5); color: #EFD9BF; font: 600 1.2rem Montserrat, sans-serif;
     letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
@@ -84,6 +101,11 @@
     0% { transform: none; } 10% { transform: rotate(-2deg); } 20% { transform: rotate(2deg); } 30% { transform: translateY(-2px) rotate(-3.5deg); } 40% { transform: rotate(3.5deg); }
     50% { transform: translateY(-5px) rotate(-5deg); } 60% { transform: translateY(-4px) rotate(5.5deg); } 70% { transform: translateY(-8px) rotate(-7deg); }
     80% { transform: translateY(-10px) rotate(7.5deg); } 90% { transform: translateY(-14px) rotate(-9deg) scale(1.05); } 100% { transform: translateY(-6px) scale(1.06); } }
+  @keyframes tgu-i-dim { to { opacity: .22; } }
+  @keyframes tgu-i-shake { 0%, 100% { transform: translateY(-6px) scale(1.06) rotate(0deg); } 25% { transform: translateY(-9px) scale(1.06) rotate(-6deg); } 75% { transform: translateY(-9px) scale(1.06) rotate(6deg); } }
+  @keyframes tgu-i-pop { from { transform: translateY(-6px) scale(1.06); } to { transform: none; } }
+  @keyframes tgu-i-pulse { from { opacity: .65; } to { opacity: 1; } }
+  @keyframes tgu-i-beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
   @keyframes tgu-i-tense { from { transform: none; } to { transform: scale(1.12); } }
   @keyframes tgu-i-kick { 0% { transform: scale(1.12); } 30% { transform: scale(.97); } 100% { transform: scale(1); } }
   @keyframes tgu-i-leak { 0% { opacity: 0; } 35% { opacity: .5; } 55% { opacity: .25; } 100% { opacity: 1; } }
@@ -144,11 +166,14 @@
           </g>
         </svg>
       </div>
-      <div class="tgu-intro__textwrap">
-        <p class="tgu-intro__text" id="TguIntroText">Mystery boxes are here</p>
-        <span class="tgu-intro__sheen" aria-hidden="true"></span>
+      <div class="tgu-intro__words">
+        <p class="tgu-intro__tap" aria-hidden="true">Tap to open<small>Sound on</small></p>
+        <div class="tgu-intro__textwrap">
+          <p class="tgu-intro__text" id="TguIntroText">Mystery boxes are here</p>
+          <span class="tgu-intro__sheen" aria-hidden="true"></span>
+        </div>
+        <p class="tgu-intro__sub">Pick your price. We pick the surprise.</p>
       </div>
-      <p class="tgu-intro__sub">Pick your price. We pick the surprise.</p>
     </div>
   </div>
   <div class="tgu-intro__flash" aria-hidden="true"></div>
@@ -169,9 +194,51 @@
       el.style.pointerEvents = 'none';
       setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 350);
     }
-    setTimeout(done, 6000);
+    setTimeout(done, 9000);
     var skipBtn = document.getElementById('TguIntroSkip');
-    if (skipBtn) skipBtn.addEventListener('click', function () { el.classList.add('is-done'); done(); });
+    if (skipBtn) skipBtn.addEventListener('click', function (ev) { ev.stopPropagation(); el.classList.add('is-done'); done(); });
+
+    // Open the box: on tap (with sound and a buzz) or by itself after a moment
+    var t0 = Date.now(), opened = false, audio = null;
+    function boom(ctx) {
+      try {
+        var t = ctx.currentTime, sr = ctx.sampleRate;
+        var out = ctx.createGain(); out.gain.value = .55; out.connect(ctx.destination);
+        var o = ctx.createOscillator(), og = ctx.createGain();
+        o.type = 'sine'; o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(36, t + .55);
+        og.gain.setValueAtTime(1, t); og.gain.exponentialRampToValueAtTime(.001, t + .9);
+        o.connect(og); og.connect(out); o.start(t); o.stop(t + .95);
+        var buf = ctx.createBuffer(1, Math.floor(sr * .8), sr), data = buf.getChannelData(0);
+        for (var j = 0; j < data.length; j++) data[j] = Math.random() * 2 - 1;
+        var nz = ctx.createBufferSource(), lp = ctx.createBiquadFilter(), ng = ctx.createGain();
+        nz.buffer = buf; lp.type = 'lowpass'; lp.frequency.setValueAtTime(2600, t); lp.frequency.exponentialRampToValueAtTime(180, t + .6);
+        ng.gain.setValueAtTime(.7, t); ng.gain.exponentialRampToValueAtTime(.001, t + .7);
+        nz.connect(lp); lp.connect(ng); ng.connect(out); nz.start(t);
+        for (var q = 0; q < 7; q++) {
+          var p = ctx.createOscillator(), pg = ctx.createGain(), st = t + .12 + q * .07;
+          p.type = 'sine'; p.frequency.value = 1700 + Math.random() * 2200;
+          pg.gain.setValueAtTime(0, st); pg.gain.linearRampToValueAtTime(.07, st + .01); pg.gain.exponentialRampToValueAtTime(.001, st + .35);
+          p.connect(pg); pg.connect(out); p.start(st); p.stop(st + .4);
+        }
+      } catch (e) {}
+    }
+    function open() {
+      if (opened || finished) return;
+      opened = true;
+      el.classList.add('is-open');
+      if (audio) boom(audio);
+    }
+    el.addEventListener('click', function () {
+      if (opened) return;
+      try {
+        var AC = window.AudioContext || window.webkitAudioContext;
+        if (AC && !audio) { audio = new AC(); if (audio.resume) audio.resume(); }
+      } catch (e) { audio = null; }
+      try { if (navigator.vibrate) navigator.vibrate([25, 30, 70]); } catch (e) {}
+      var wait = Math.max(0, 1500 - (Date.now() - t0));
+      setTimeout(open, wait);
+    });
+    setTimeout(open, 3400);
     el.addEventListener('animationend', function (e) { if (e.target === el) done(); });
     try {
     var NS = 'http://www.w3.org/2000/svg';
