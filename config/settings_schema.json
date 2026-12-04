@@ -109,6 +109,17 @@
         "id": "tgu_new_badge_label",
         "label": "Badge text",
         "default": "Just in"
+      },
+      {
+        "type": "header",
+        "content": "Homepage intro"
+      },
+      {
+        "type": "checkbox",
+        "id": "tgu_intro",
+        "label": "Play the mystery box intro on the homepage",
+        "info": "Plays once per visit. Visitors can skip it.",
+        "default": true
       }
     ]
   },
