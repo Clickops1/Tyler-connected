@@ -22,6 +22,7 @@
   .tgu-intro { position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; color: #F7EFE4; transform-origin: 50% 42%;
     background: radial-gradient(ellipse at 50% 42%, #353b2b 0%, #262A1B 48%, #0e100a 100%);
     animation: tgu-i-dive .75s cubic-bezier(.6, 0, .9, .4) 4.45s forwards; }
+  .tgu-intro[style*="pointer-events"] { visibility: hidden; }
   .tgu-intro-off .tgu-intro { display: none; }
   .tgu-intro.is-done { animation: tgu-i-fade .3s ease-in forwards; }
   .tgu-intro * { box-sizing: border-box; }
@@ -160,7 +161,19 @@
     if (!el || document.documentElement.classList.contains('tgu-intro-off')) return;
     try { sessionStorage.setItem('tgu-intro-seen', '1'); } catch (e) {}
     var html = document.documentElement;
-    html.style.overflow = 'hidden';
+    var finished = false;
+    function done() {
+      if (finished) return;
+      finished = true;
+      html.style.overflow = '';
+      el.style.pointerEvents = 'none';
+      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 350);
+    }
+    setTimeout(done, 6000);
+    var skipBtn = document.getElementById('TguIntroSkip');
+    if (skipBtn) skipBtn.addEventListener('click', function () { el.classList.add('is-done'); done(); });
+    el.addEventListener('animationend', function (e) { if (e.target === el) done(); });
+    try {
     var NS = 'http://www.w3.org/2000/svg';
 
     // Map: contours, a dotted trail that draws to an X where the box lands
@@ -180,8 +193,8 @@
       ' S ' + (tx - W * 0.05) + ' ' + (ty + H * 0.12) + ', ' + tx + ' ' + ty;
     var trail = document.getElementById('TguIntroTrail'), tm = document.getElementById('TguIntroTrailMaskPath');
     trail.setAttribute('d', d); tm.setAttribute('d', d);
-    var len = tm.getTotalLength ? tm.getTotalLength() : 2000;
-    tm.style.strokeDasharray = len; tm.style.strokeDashoffset = len;
+    tm.setAttribute('pathLength', '1');
+    tm.style.strokeDasharray = '1'; tm.style.strokeDashoffset = '1';
     document.getElementById('TguIntroX').setAttribute('transform', 'translate(' + tx + ' ' + ty + ')');
 
     // The burst: real finds and sparks
@@ -217,15 +230,9 @@
         w.split('').map(function (ch) { return '<span style="--i:' + (k++) + '">' + ch + '</span>'; }).join('') + '</span>';
     }).join(' ');
 
-    var finished = false;
-    function done() {
-      if (finished) return;
-      finished = true;
-      html.style.overflow = '';
-      setTimeout(function () { el.remove(); }, 350);
+    html.style.overflow = 'hidden';
+    } catch (err) {
+      done();
     }
-    document.getElementById('TguIntroSkip').addEventListener('click', function () { el.classList.add('is-done'); done(); });
-    el.addEventListener('animationend', function (e) { if (e.target === el) done(); });
-    setTimeout(done, 6000);
   })();
 </script>
