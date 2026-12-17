@@ -377,7 +377,7 @@
         "padding_bottom": 80,
         "categories_heading": "Pick your category",
         "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
-        "categories_note": "Choose a category when you add a box to your cart.",
+        "categories_note": "Pick one or more categories, or let us mix it up.",
         "wrap_label": "Gift wrap +",
         "wrap_free_label": "Free gift wrap",
         "fallback_link": "/collections/mystery-boxes"

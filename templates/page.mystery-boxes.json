@@ -118,7 +118,7 @@
         "padding_bottom": 96,
         "categories_heading": "Pick your category",
         "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
-        "categories_note": "Choose a category when you add a box to your cart.",
+        "categories_note": "Pick one or more categories, or let us mix it up.",
         "wrap_label": "Gift wrap +",
         "wrap_free_label": "Free gift wrap",
         "fallback_link": "/collections/mystery-boxes"
@@ -209,8 +209,8 @@
         "q2": {
           "type": "question",
           "settings": {
-            "question": "Can I pick a category?",
-            "answer": "<p>Yes. Choose from health & beauty, electronics & toys, pet, home goods or collectibles when you add a box to your cart.</p>"
+            "question": "Can I pick the categories?",
+            "answer": "<p>Yes. Pick as many as you like from health & beauty, electronics & toys, pet, home goods and collectibles, or choose Mix it up and we'll surprise you.</p>"
           }
         },
         "q3": {
