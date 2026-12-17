@@ -516,3 +516,5 @@ p, .rte { text-wrap: pretty; }
 .tgu-cats__chip input:checked + span::before { content: "\2713"; font-weight: 700; }
 .tgu-cats__chip input:focus-visible + span { outline: 2px solid rgb(var(--color-foreground)); outline-offset: 2px; }
 .tgu-cats__chip--mix span { border-style: dashed; }
+.tgu-cats__note.is-warn { animation: tgu-cats-warn 1.2s ease; }
+@keyframes tgu-cats-warn { 0%, 60% { opacity: 1; color: #A0432A; font-weight: 600; } 100% { opacity: .75; } }

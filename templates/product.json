@@ -106,10 +106,11 @@
           "type": "tgu_categories",
           "settings": {
             "heading": "Pick your categories",
-            "note": "Pick one, a few, or let us mix it up.",
+            "note": "Pick up to 2 categories, or let us mix it up.",
             "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
             "mix_label": "Mix it up",
-            "property_name": "Categories"
+            "property_name": "Categories",
+            "max_picks": 2
           }
         }
       },

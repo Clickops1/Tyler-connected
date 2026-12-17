@@ -812,9 +812,10 @@
           "content": "Lets customers tick several categories for one mystery box, or Mix it up. Shows on products tagged mystery-box. Their picks appear on the order."
         },
         { "type": "text", "id": "heading", "label": "Heading", "default": "Pick your categories" },
-        { "type": "text", "id": "note", "label": "Note", "default": "Pick one, a few, or let us mix it up." },
+        { "type": "text", "id": "note", "label": "Note", "default": "Pick up to 2 categories, or let us mix it up." },
         { "type": "text", "id": "categories", "label": "Categories (comma separated)", "default": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles" },
         { "type": "text", "id": "mix_label", "label": "Mix option", "default": "Mix it up" },
+        { "type": "range", "id": "max_picks", "label": "Most categories per box", "min": 0, "max": 5, "step": 1, "default": 2, "info": "0 means no limit." },
         { "type": "text", "id": "property_name", "label": "Name on the order", "default": "Categories" }
       ]
     },
