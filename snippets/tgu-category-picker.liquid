@@ -1,0 +1,64 @@
+{%- comment -%}
+  Mystery box category picker: customers tick any categories they want in one box, or "Mix it up".
+  The picks go on the order as a line item property ("Categories: Pet, Home goods").
+  Shows only on products tagged mystery-box that don't already have a "Category" option.
+
+  Accepts:
+  - block: {Object} the tgu_categories block
+  - product: {Object}
+  - product_form_id: {String} id of the product form the picks are sent with
+{%- endcomment -%}
+{%- liquid
+  assign show_picker = false
+  if product.tags contains 'mystery-box'
+    assign show_picker = true
+  endif
+  if product.options contains 'Category'
+    assign show_picker = false
+  endif
+  assign categories = block.settings.categories | split: ','
+  assign mix_label = block.settings.mix_label | default: 'Mix it up'
+  assign picker_id = 'TguCats-' | append: product_form_id
+-%}
+{%- if show_picker -%}
+  <fieldset class="tgu-cats" id="{{ picker_id }}" {{ block.shopify_attributes }}>
+    <legend class="form__label tgu-cats__legend">{{ block.settings.heading | escape }}</legend>
+    {%- if block.settings.note != blank -%}
+      <p class="tgu-cats__note">{{ block.settings.note | escape }}</p>
+    {%- endif -%}
+    <div class="tgu-cats__list">
+      <label class="tgu-cats__chip tgu-cats__chip--mix">
+        <input type="checkbox" value="{{ mix_label | escape }}" data-mix checked>
+        <span>{{ mix_label | escape }}</span>
+      </label>
+      {%- for c in categories -%}
+        {%- assign name = c | strip -%}
+        {%- if name != blank -%}
+          <label class="tgu-cats__chip">
+            <input type="checkbox" value="{{ name | escape }}" data-cat>
+            <span>{{ name | escape }}</span>
+          </label>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <input type="hidden" name="properties[{{ block.settings.property_name | default: 'Categories' | escape }}]" value="{{ mix_label | escape }}" form="{{ product_form_id }}" data-value>
+  </fieldset>
+  <script>
+    (function () {
+      var root = document.getElementById({{ picker_id | json }});
+      if (!root) return;
+      var mix = root.querySelector('[data-mix]');
+      var cats = Array.prototype.slice.call(root.querySelectorAll('[data-cat]'));
+      var out = root.querySelector('[data-value]');
+      function sync(changed) {
+        if (changed === mix && mix.checked) cats.forEach(function (c) { c.checked = false; });
+        if (changed && changed !== mix && changed.checked) mix.checked = false;
+        var picked = cats.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
+        if (!picked.length) mix.checked = true;
+        out.value = mix.checked ? mix.value : picked.join(', ');
+      }
+      root.addEventListener('change', function (e) { sync(e.target); });
+      sync(null);
+    })();
+  </script>
+{%- endif -%}

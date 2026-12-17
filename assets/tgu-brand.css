@@ -502,3 +502,17 @@ h1, h2, h3, .h0, .h1, .h2, .tgu-display, .tgu-h2 { text-wrap: balance; }
 p, .rte { text-wrap: pretty; }
 .button:active:not(:disabled) { transform: translateY(1px) scale(0.98); }
 .rte p, .tgu-body-l { max-width: 68ch; }
+
+/* ---------- Mystery box category picker ---------- */
+.tgu-cats { border: 0; margin: 0 0 1.6rem; padding: 0; min-width: 0; }
+.tgu-cats__legend { padding: 0; margin-bottom: .4rem; }
+.tgu-cats__note { margin: 0 0 1rem; font-size: 1.4rem; opacity: .75; }
+.tgu-cats__list { display: flex; flex-wrap: wrap; gap: .8rem; }
+.tgu-cats__chip { position: relative; cursor: pointer; }
+.tgu-cats__chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.tgu-cats__chip span { display: inline-flex; align-items: center; gap: .6rem; padding: 1rem 1.6rem; border-radius: 40px; border: 1px solid rgba(var(--color-foreground), .35);
+  font-size: 1.4rem; line-height: 1.2; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+.tgu-cats__chip input:checked + span { background: rgb(var(--color-foreground)); color: rgb(var(--color-background)); border-color: rgb(var(--color-foreground)); }
+.tgu-cats__chip input:checked + span::before { content: "\2713"; font-weight: 700; }
+.tgu-cats__chip input:focus-visible + span { outline: 2px solid rgb(var(--color-foreground)); outline-offset: 2px; }
+.tgu-cats__chip--mix span { border-style: dashed; }

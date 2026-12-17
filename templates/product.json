@@ -101,6 +101,16 @@
             "icon": "return",
             "content": "<p>Most items are sold as-is, so please look closely at the photos and description, or come see it in person first. We do sometimes accept returns case by case: call or text 414-732-4767 or email GreatunknownLLC@gmail.com before you send anything back. See our <a href=\"/policies/refund-policy\">return policy</a> for the details.</p>"
           }
+        },
+        "tgu_categories": {
+          "type": "tgu_categories",
+          "settings": {
+            "heading": "Pick your categories",
+            "note": "Pick one, a few, or let us mix it up.",
+            "categories": "Health & beauty, Electronics & toys, Pet, Home goods, Collectibles",
+            "mix_label": "Mix it up",
+            "property_name": "Categories"
+          }
         }
       },
       "block_order": [
@@ -110,6 +120,7 @@
         "tgu_compare",
         "inventory",
         "tgu_condition",
+        "tgu_categories",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
